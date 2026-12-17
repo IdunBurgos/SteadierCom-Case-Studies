@@ -1,0 +1,659 @@
+bigg id	chebi id	chebi id source	chebi class	chebi class source	self defined super class
+M_12dgr160_e	CHEBI:82929: 1,2-dipalmitoyl-sn-glycerol	Codex (human verified)	CHEBI:35741: glycerolipid	automatic	lipids
+M_12dgr180_e	CHEBI:41847: 1,2-dioctadecanoyl-sn-glycerol	Codex (human verified)	CHEBI:35741: glycerolipid	automatic	lipids
+M_12ppd__R_e	CHEBI:352: (R)-propane-1,2-diol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_12ppd__S_e	CHEBI:440: (S)-propane-1,2-diol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_13dampp_e	CHEBI:57484: trimethylenediaminium	Codex (human verified)	CHEBI:88061: polyamine	Codex	polyamines
+M_13ppd_e	CHEBI:8471: propane-1,3-diol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_14glucan_e			CHEBI:15444: (1->4)-alpha-D-glucan	Codex (human verified)	oligosaccharides
+M_15dap_e	CHEBI:3288: cadaverine	model	CHEBI:88061: polyamine	automatic	polyamines
+M_1ag160_e	CHEBI:75542: 1-hexadecanoyl-sn-glycerol	Codex (human verified)	CHEBI:35741: glycerolipid	automatic	lipids
+M_1ag180_e	CHEBI:75550: 1-stearoyl-sn-glycerol	Codex (human verified)	CHEBI:35741: glycerolipid	automatic	lipids
+M_1ag181d9_e	CHEBI:75757: 1-oleoyl-sn-glycerol	Codex (human verified)	CHEBI:35741: glycerolipid	automatic	lipids
+M_1ag182d9d12_e	CHEBI:75561: 1-linoleoyl-sn-glycerol	Codex (human verified)	CHEBI:35741: glycerolipid	automatic	lipids
+M_23camp_e	CHEBI:823: 2',3'-cyclic AMP	model	CHEBI:26401: purines	automatic	nucleotides & deriv.
+M_23ccmp_e	CHEBI:824: 2',3'-cyclic CMP	model	CHEBI:39447: pyrimidines	automatic	nucleotides & deriv.
+M_23cgmp_e	CHEBI:825: 2',3'-cyclic GMP	model	CHEBI:26401: purines	automatic	nucleotides & deriv.
+M_23cump_e	CHEBI:826: 2',3'-cyclic UMP	model	CHEBI:39447: pyrimidines	automatic	nucleotides & deriv.
+M_23dappa_e	CHEBI:49983: 3-aminoalaninate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_23dhbzs3_e			CHEBI:33566: catechols	Codex	siderophores
+M_25dkglcn_e	CHEBI:1070: 2,5-didehydro-D-gluconic acid	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_26dap__M_e	CHEBI:10598: meso-2,6-diaminopimelic acid	model	CHEBI:33709: amino acid	automatic	amino acids & deriv.
+M_2ameph_e	CHEBI:172: (2-aminoethyl)phosphonic acid	model	CHEBI:35352: organonitrogen compound	automatic	organonitrogen compounds
+M_2ddglcn_e	CHEBI:1059: 2-dehydro-3-deoxy-D-gluconic acid	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_2dhglcn_e	CHEBI:1066: 2-dehydro-D-gluconate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_2h3mb_e			CHEBI:28868: fatty acid anion	Codex (human verified)	fatty acids
+M_2h3mp_e	CHEBI:133085: 2-hydroxy-3-methylpentanoate	manual	CHEBI:28868: fatty acid anion	automatic	fatty acids
+M_2hxmp_e	CHEBI:974: salicyl alcohol	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_2m35mdntha_e					other
+M_2mba_e			CHEBI:35366: fatty acid	Codex (human verified)	fatty acids
+M_2mbald_e	CHEBI:1200: 2-methylbutanal	model	CHEBI:17478: aldehyde	automatic	alcohols & aldehydes
+M_2mpa_e			CHEBI:35366: fatty acid	Codex (human verified)	fatty acids
+M_2obut_e	CHEBI:1250: 2-oxobutanoic acid	model	CHEBI:35366: fatty acid	automatic	fatty acids
+M_2pg_e	CHEBI:58289: 2-phosphonato-D-glycerate(3−)	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_2pglyc_e	CHEBI:58033: 2-phosphonatoglycolate(3−)	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_34dhbz_e	CHEBI:1380: 3,4-dihydroxybenzoic acid	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_34dhcinm_e	CHEBI:36281: caffeic acid	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_34dhpac_e	CHEBI:1385: 3,4-dihydroxyphenylacetaldehyde	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_34dhphe_e	CHEBI:57504: L-dopa zwitterion	Codex	CHEBI:33709: amino acid	Codex	amino acids & deriv.
+M_35dnta_e					other
+M_3amp_e	CHEBI:1333: 3'-AMP	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_3cmp_e	CHEBI:1335: 3'-CMP	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_3gmp_e	CHEBI:5567: guanosine 3'-monophosphate	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_3h4atb_e					other
+M_3hcinnm_e	CHEBI:47927: 3-coumarate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_3hoxpac_e	CHEBI:1550: 3-hydroxyphenylacetic acid	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_3hpppn_e	CHEBI:57277: 3-(3-hydroxyphenyl)propanoate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_3mb_e	CHEBI:48942: isovalerate	model	CHEBI:58956: branched-chain saturated fatty acid anion	automatic	fatty acids
+M_3mba_e			CHEBI:35366: fatty acid	Codex (human verified)	fatty acids
+M_3oxoadp_e	CHEBI:1631: 3-oxoadipate(2−)	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_3pg_e	CHEBI:58272: 3-phosphonato-D-glycerate(3−)	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_3ump_e	CHEBI:1361: 3'-UMP	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_4abut_e	CHEBI:11961: γ-aminobutyrate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_4abutn_e	CHEBI:1785: 4-aminobutanal	model	CHEBI:17478: aldehyde	automatic	alcohols & aldehydes
+M_4abz_e	CHEBI:11959: 4-aminobenzoate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_4abzglu_e			CHEBI:22702: benzamides	Codex	aromatic compounds
+M_4ahmmp_e	CHEBI:1781: 4-amino-5-hydroxymethyl-2-methylpyrimidine	model	CHEBI:39447: pyrimidines	automatic	nucleotides & deriv.
+M_4crsol_e	CHEBI:1816: p-cresol	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_4hba_e	CHEBI:67410: p-hydroxybenzyl alcohol	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_4hbald_e	CHEBI:1857: 4-hydroxybenzaldehyde	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_4hbz_e	CHEBI:1858: 4-hydroxybenzoic acid	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_4hoxpac_e	CHEBI:1874: 4-hydroxyphenylacetic acid	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_4hoxpacd_e	CHEBI:1872: (4-hydroxyphenyl)acetaldehyde	model	CHEBI:17478: aldehyde	automatic	alcohols & aldehydes
+M_4hphac_e	CHEBI:31128: 4-hydroxyphenyl acetate	model	CHEBI:33853: phenols	Codex	aromatic compounds
+M_4hpro_DC_e	CHEBI:16231: cis-4-hydroxy-D-proline	manual	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_4hpro_LT_e	CHEBI:62978: 4-hydroxyprolinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_4hptn_e	CHEBI:231928: 4-hydroxypentanoate	Codex	CHEBI:28868: fatty acid anion	automatic	fatty acids
+M_4hthr_e	CHEBI:1853: 4-hydroxy-L-threonine	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_4oxptn_e	CHEBI:39150: 4-oxopentanoate	Codex	CHEBI:28868: fatty acid anion	automatic	fatty acids
+M_5aptn_e	CHEBI:86394: 5-aminopentanoate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_5dglcn_e	CHEBI:2051: 5-dehydro-D-gluconic acid	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_5drib_e	CHEBI:62012: 5-deoxy-D-ribose	model	CHEBI:23639: deoxy sugar	automatic	carbohydrate derivatives
+M_5g2oxpt_e	CHEBI:12129: 5-guanidino-2-oxopentanoate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_5mcsn_e	CHEBI:2094: 5-methylcytosine	model	CHEBI:39447: pyrimidines	automatic	nucleotides & deriv.
+M_5mdru1p_e	CHEBI:2100: S-methyl-5-thio-D-ribulose 1-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_5mtr_e	CHEBI:2101: S-methyl-5-thio-D-ribose	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_5oxpro_e	CHEBI:57606: 5-oxoprolinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_6apa_e	CHEBI:2172: 6-aminopenicillanic acid	model	CHEBI:33575: carboxylic acid	automatic	carboxylic acids
+M_6atha_e					other
+M_6hnac_e	CHEBI:57664: 6-hydroxynicotinate(1−)	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_6pgc_e	CHEBI:12232: 6-phospho-D-gluconate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_LalaDgluMdapDala_e			CHEBI:25676: oligopeptide	Codex (human verified)	oligopeptides
+M_LalaDgluMdap_e			CHEBI:16670: peptide	Codex	oligopeptides
+M_LalaDglu_e	CHEBI:61566: L-alanyl-D-glutamic acid	model	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_LalaLglu_e	CHEBI:61565: L-alanyl-L-glutamic acid	model	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_Larab_e	CHEBI:10286: α-L-arabinan	model	CHEBI:22590: arabinan	automatic	oligosaccharides
+M_Lcyst_e	CHEBI:58090: L-cysteate(1−)	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_Ncbmpts_e	CHEBI:7258: N-carbamoylputrescine	model	CHEBI:88061: polyamine	automatic	polyamines
+M_R3hdec4e_e			CHEBI:28868: fatty acid anion	Codex (human verified)	fatty acids
+M_R_3h4atba_e					other
+M_R_3h6atha_e					other
+M_R_3hcmrs7e_e					other
+M_R_3hdcaa_e			CHEBI:28868: fatty acid anion	Codex (human verified)	fatty acids
+M_R_3hdd5ea_e			CHEBI:35366: fatty acid	Codex (human verified)	fatty acids
+M_R_3hdd6e_e			CHEBI:28868: fatty acid anion	Codex (human verified)	fatty acids
+M_R_3hdda_e			CHEBI:28868: fatty acid anion	Codex (human verified)	fatty acids
+M_R_3hhdca_e			CHEBI:28868: fatty acid anion	Codex (human verified)	fatty acids
+M_R_3hhpa_e			CHEBI:28868: fatty acid anion	Codex (human verified)	fatty acids
+M_R_3hhxa_e			CHEBI:28868: fatty acid anion	Codex (human verified)	fatty acids
+M_R_3hnonaa_e			CHEBI:35366: fatty acid	Codex (human verified)	fatty acids
+M_R_3hocta_e			CHEBI:28868: fatty acid anion	Codex (human verified)	fatty acids
+M_R_3hpba_e					other
+M_R_3hpdeca_e					other
+M_R_3hphpa_e					other
+M_R_3hphxa_e					other
+M_R_3hpnona_e					other
+M_R_3hpocta_e					other
+M_R_3hppta_e					other
+M_R_3hpt_e			CHEBI:28868: fatty acid anion	Codex (human verified)	fatty acids
+M_R_3htd58e_e			CHEBI:35366: fatty acid	Codex (human verified)	fatty acids
+M_R_3htd5e_e			CHEBI:28868: fatty acid anion	Codex (human verified)	fatty acids
+M_R_3httdca_e	CHEBI:85635: (R)-3-hydroxytetradecanoate	Codex (human verified)	CHEBI:28868: fatty acid anion	automatic	fatty acids
+M_T4hcinnm_e	CHEBI:11978: 4-coumarate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_abg4_e			CHEBI:22702: benzamides	Codex	aromatic compounds
+M_abt__D_e	CHEBI:4105: D-arabinitol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_abt__L_e	CHEBI:6184: L-arabinitol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_abt_e	CHEBI:6184: L-arabinitol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_ac_e	CHEBI:13704: acetate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_acac_e	CHEBI:2391: acetoacetic acid	model	CHEBI:35366: fatty acid	automatic	fatty acids
+M_acald_e	CHEBI:2383: acetaldehyde	model	CHEBI:17478: aldehyde	automatic	alcohols & aldehydes
+M_acetone_e	CHEBI:2398: acetone	model	CHEBI:17087: ketone	automatic	ketones
+M_acgal1p_e	CHEBI:55404: N-acetyl-D-galactosamine 1-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_acgal_e	CHEBI:7201: N-acetylgalactosamine	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_acgam1p_e	CHEBI:7125: 2-acetamido-2-deoxy-D-glucopyranose 1-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_acgam_e	CHEBI:7123: aldehydo-N-acetyl-D-glucosamine	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_acglu_e	CHEBI:7150: N-acetyl-L-glutamic acid	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_acmana_e	CHEBI:7141: aldehydo-N-acetyl-D-mannosamine	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_acmum_e	CHEBI:47965: N-acetylmuramic acid	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_acnam_e	CHEBI:58705: N-acetyl-β-neuraminate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_acon_C_e	CHEBI:10482: cis-aconitic acid	model	CHEBI:33575: carboxylic acid	automatic	carboxylic acids
+M_acser_e	CHEBI:7668: O-acetyl-L-serine	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_actn__R_e	CHEBI:335: (R)-acetoin	model	CHEBI:35681: secondary alcohol	automatic	alcohols & aldehydes
+M_acysbmn_e					other
+M_ad_e	CHEBI:49028: acetimidic acid	model	CHEBI:35352: organonitrogen compound	automatic	organonitrogen compounds
+M_ade_e	CHEBI:2470: adenine	model	CHEBI:18282: nucleobase	automatic	nucleotides & deriv.
+M_adn_e	CHEBI:2472: adenosine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_ag_e	CHEBI:30051: silver(1+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_agm_e	CHEBI:2514: agmatine	model	CHEBI:35352: organonitrogen compound	automatic	organonitrogen compounds
+M_airs_e					other
+M_akg_e	CHEBI:30916: 2-oxoglutarate(1−)	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_ala_B_e	CHEBI:63070: β-alaninate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_ala_L_asp__L_e	CHEBI:73803: Ala-Asp	model	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_ala_L_glu__L_e	CHEBI:61396: L-alanyl-L-glutamate(1−)	Codex (human verified)	CHEBI:46761: dipeptide	Codex (human verified)	oligopeptides
+M_ala_L_thr__L_e	CHEBI:73762: Ala-Thr	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_ala__D_e	CHEBI:32435: D-alaninate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_ala__L_e	CHEBI:32439: alaninate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_ala_gln_e	CHEBI:73788: Ala-Gln	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_ala_his_e	CHEBI:73771: Ala-His	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_ala_leu_e	CHEBI:73770: Ala-Leu	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_alaala_e	CHEBI:4088: D-alanyl-D-alanine	model	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_alagly_e	CHEBI:73757: Ala-Gly	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_alahis_e	CHEBI:73771: Ala-His	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_alaleu_e	CHEBI:73770: Ala-Leu	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_alathr_e	CHEBI:73762: Ala-Thr	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_alatrp_e	CHEBI:73808: Ala-Trp	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_algac_MG_14_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_algac_MG_23_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_algac_MG_32_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_algac_MG_41_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_algac__M_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_all__D_e	CHEBI:4093: D-allopyranose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_alltn_e	CHEBI:2594: allantoin	model	CHEBI:47857: ureas	automatic	urea & deriv.
+M_amp_e	CHEBI:2356: adenosine 5'-monophosphate	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_anhgm_e					other
+M_apc_e	CHEBI:28971: ampicillin	Codex (human verified)	CHEBI:33575: carboxylic acid	automatic	carboxylic acids
+M_arab__D_e	CHEBI:46994: D-arabinopyranose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_arab__L_e	CHEBI:6182: aldehydo-L-arabinose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_araban__L_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_arbt6p_e	CHEBI:2807: arbutin 6-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_arbt_e	CHEBI:2806: hydroquinone O-β-D-glucopyranoside	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_arg__D_e	CHEBI:32688: D-argininate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_arg__L_e	CHEBI:32695: argininate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_argp_e	CHEBI:58477: Nω-phosphonato-L-arginine	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_ascb__L_e	CHEBI:2868: L-ascorbic acid	model	CHEBI:176783: vitamin C	automatic	vitamins
+M_asn__D_e	CHEBI:28159: D-asparagine	Codex (human verified)	CHEBI:33709: amino acid	automatic	amino acids & deriv.
+M_asn__L_e	CHEBI:32660: asparaginate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_aso3_e	CHEBI:2846: arsenite(3−)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_aso4_e	CHEBI:2843: arsenic acid	model	CHEBI:24835: inorganic molecular entity	Codex (human verified)	inorganic ions & atoms
+M_asp__D_e	CHEBI:4108: D-aspartic acid	model	CHEBI:33709: amino acid	automatic	amino acids & deriv.
+M_asp__L_e	CHEBI:132943: aspartate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_balaala_e	CHEBI:73833: β-Ala-Ala	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_balabala_e			CHEBI:46761: dipeptide	Codex (human verified)	oligopeptides
+M_balagly_e	CHEBI:73834: β-Ala-Gly	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_balaleu_e			CHEBI:46761: dipeptide	Codex (human verified)	oligopeptides
+M_balamd_e					other
+M_bhb_e	CHEBI:322: (R)-3-hydroxybutyric acid	model	CHEBI:35366: fatty acid	automatic	fatty acids
+M_biliverd_e	CHEBI:57991: biliverdin(2−)	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_bmn_e	CHEBI:62828: methylbimane	model	CHEBI:35352: organonitrogen compound	automatic	organonitrogen compounds
+M_btd_RR_e	CHEBI:16982: (R,R)-butane-2,3-diol	Codex (human verified)	CHEBI:35681: secondary alcohol	automatic	alcohols & aldehydes
+M_btn_e	CHEBI:3108: biotin	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_btoh_e	CHEBI:612: butan-1-ol	model	CHEBI:15734: primary alcohol	automatic	alcohols & aldehydes
+M_but_e	CHEBI:17968: butyrate	manual	CHEBI:28868: fatty acid anion	automatic	fatty acids
+M_buts_e	CHEBI:61911: butane-1-sulfonate	Codex (human verified)	CHEBI:33261: organosulfur compound	Codex	organosulfur compounds
+M_butso3_e	CHEBI:61911: butane-1-sulfonate	Codex (human verified)	CHEBI:33261: organosulfur compound	Codex	organosulfur compounds
+M_bz_e	CHEBI:13879: benzoate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_bzal_e	CHEBI:3019: benzaldehyde	model	CHEBI:17478: aldehyde	automatic	alcohols & aldehydes
+M_bzalc_e	CHEBI:25399: cresol	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_ca2_e	CHEBI:3308: calcium(2+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_carn_e	CHEBI:57485: carnosine zwitterion	Codex	CHEBI:46761: dipeptide	Codex (human verified)	oligopeptides
+M_catechol_e	CHEBI:3467: catechol	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_cd2_e	CHEBI:3290: cadmium(2+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_cell4_e	CHEBI:62974: cellotetraose	Codex (human verified)	CHEBI:50699: oligosaccharide (undefined)	automatic	oligosaccharides
+M_cell6_e	CHEBI:143194: D-cellohexaose	Codex (human verified)	CHEBI:50699: oligosaccharide (undefined)	automatic	oligosaccharides
+M_cellb_e	CHEBI:10358: β-cellobiose	model	CHEBI:36233: disaccharide	automatic	simple sugars
+M_cgly_e	CHEBI:4047: L-cysteinylglycine	model	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_ch4s_e	CHEBI:6814: methanethiol	model	CHEBI:33261: organosulfur compound	automatic	organosulfur compounds
+M_chol_e	CHEBI:3665: choline	model	CHEBI:35352: organonitrogen compound	Codex	organonitrogen compounds
+M_chols_e	CHEBI:3669: choline sulfate	model	CHEBI:35352: organonitrogen compound	automatic	organonitrogen compounds
+M_chor_e	CHEBI:3677: chorismic acid	model	CHEBI:33575: carboxylic acid	automatic	carboxylic acids
+M_chsterol_e	CHEBI:3659: cholesterol	model	CHEBI:35341: steroid	automatic	steroids
+M_chtbs_e	CHEBI:28681: N,N'-diacetylchitobiose	Codex (human verified)	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_cinnm_e	CHEBI:23248: cinnamate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_cit_e	CHEBI:133748: citrate anion	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_citr__L_e	CHEBI:66922: citrullinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_cl_e	CHEBI:3616: chloride	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_cm_e	CHEBI:3603: chloramphenicol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_cmcbtt_e			CHEBI:24650: hydroxamic acid	Codex	siderophores
+M_cmp_e	CHEBI:58120: cytidine 5'-monophosphate(2−)	model	CHEBI:39447: pyrimidines	automatic	nucleotides & deriv.
+M_co2_e	CHEBI:3283: carbon dioxide	model	CHEBI:138675: gas molecular entity	automatic	gases
+M_co_e	CHEBI:3282: carbon monoxide	model	CHEBI:138675: gas molecular entity	automatic	gases
+M_coa_e	CHEBI:57287: coenzyme A(4−)	model	CHEBI:57287: coenzyme A(4−)	automatic	cofactors
+M_cobalt2_e	CHEBI:23337: cobalt(2+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_confrl_e	CHEBI:3858: coniferol	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_cpgn_e	CHEBI:83101: coprogen	model	CHEBI:84734: Fe(III)-complexed siderophore	automatic	siderophores
+M_cpgn_un_e	CHEBI:83125: desferricoprogen	Codex	CHEBI:83125: desferricoprogen	automatic	siderophores
+M_creat_e	CHEBI:3910: creatinine	model	CHEBI:35352: organonitrogen compound	automatic	organonitrogen compounds
+M_cresol_e			CHEBI:33853: phenols	Codex (human verified)	aromatic compounds
+M_crn_e	CHEBI:11817: carnitine	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_cro4_e	CHEBI:23231: chromate(2−)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_crtn_e	CHEBI:16737: creatinine	Codex (human verified)	CHEBI:35352: organonitrogen compound	automatic	organonitrogen compounds
+M_csn_e	CHEBI:4072: cytosine	model	CHEBI:18282: nucleobase	automatic	nucleotides & deriv.
+M_ctbt_e	CHEBI:11946: 4-(trimethylammonio)but-2-enoate	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_cu2_e	CHEBI:20882: copper(2+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_cu_e	CHEBI:23379: copper(1+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_cyan_e	CHEBI:3969: cyanide	model			other
+M_cynt_e	CHEBI:14037: cyanate	model	CHEBI:35352: organonitrogen compound	automatic	organonitrogen compounds
+M_cys__D_e	CHEBI:32449: D-cysteinate(1−)	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_cys__L_e	CHEBI:32456: cysteinate(1−)	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_cyst__L_e	CHEBI:6205: L-cystathionine	model	CHEBI:33709: amino acid	automatic	amino acids & deriv.
+M_cytd_e	CHEBI:4053: cytidine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_d23hb_e			CHEBI:33853: phenols	Codex	aromatic compounds
+M_dachi_e	CHEBI:28681: N,N'-diacetylchitobiose	Codex (human verified)	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_dad_2_e	CHEBI:4405: 2'-deoxyadenosine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_dag181d9_e	CHEBI:52333: 1,2-dioleoyl-sn-glycerol	Codex	CHEBI:35741: glycerolipid	automatic	lipids
+M_dag182d9d12_e	CHEBI:77127: 1,2-dilinoleoyl-sn-glycerol	Codex	CHEBI:35741: glycerolipid	automatic	lipids
+M_damp_e	CHEBI:10490: 2'-deoxyadenosine 5'-monophosphate	model	CHEBI:26401: purines	automatic	nucleotides & deriv.
+M_dca_e	CHEBI:27689: decanoate	Codex (human verified)	CHEBI:58954: straight-chain saturated fatty acid anion	automatic	fatty acids
+M_dcmp_e	CHEBI:10493: 2'-deoxycytosine 5'-monophosphate	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_dcyt_e	CHEBI:4407: 2'-deoxycytidine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_ddca_e	CHEBI:18262: dodecanoate	Codex (human verified)	CHEBI:58954: straight-chain saturated fatty acid anion	automatic	fatty acids
+M_dextrin_e	CHEBI:4468: dextrin	model	CHEBI:37163: glucan (undefined)	automatic	oligosaccharides
+M_dgmp_e	CHEBI:10496: 2'-deoxyguanosine 5'-monophosphate	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_dgsn_e	CHEBI:4412: 2'-deoxyguanosine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_dgudbutn_e	CHEBI:57848: 1,4-diguanidiniumylbutane	Codex	CHEBI:35352: organonitrogen compound	Codex	organonitrogen compounds
+M_dha_e	CHEBI:5453: dihydroxyacetone	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_dhap_e	CHEBI:5454: dihydroxyacetone phosphate	model	CHEBI:15734: primary alcohol	automatic	alcohols & aldehydes
+M_dhptd_e	CHEBI:29484: (S)-4,5-dihydroxypentane-2,3-dione	model	CHEBI:35681: secondary alcohol	automatic	alcohols & aldehydes
+M_diact_e	CHEBI:4479: butane-2,3-dione	model	CHEBI:17087: ketone	automatic	ketones
+M_dimp_e	CHEBI:837: 2'-deoxyinosine-5'-monophosphate	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_din_e	CHEBI:4413: 2'-deoxyinosine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_dmanur_e					other
+M_dmgly_e	CHEBI:7077: N,N-dimethylglycine	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_dms_e	CHEBI:4611: dimethyl sulfide	model	CHEBI:33261: organosulfur compound	automatic	organosulfur compounds
+M_dmso2_e					other
+M_dmso_e	CHEBI:4612: dimethyl sulfoxide	model	CHEBI:33261: organosulfur compound	automatic	organosulfur compounds
+M_dopa_e	CHEBI:1764: dopamine	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_doxrbcn_e	CHEBI:2496: doxorubicin	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_drib_e	CHEBI:90761: 2-deoxy-D-ribofuranose	model	CHEBI:23639: deoxy sugar	automatic	carbohydrate derivatives
+M_dtbt_e	CHEBI:4457: dethiobiotin	model	CHEBI:47857: ureas	automatic	urea & deriv.
+M_dtmp_e	CHEBI:10529: dTMP	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_dump_e	CHEBI:10532: dUMP	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_duri_e	CHEBI:4434: 2'-deoxyuridine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_dxyl_e	CHEBI:621: 1-deoxy-D-xylulose	model	CHEBI:23639: deoxy sugar	automatic	carbohydrate derivatives
+M_dxylnt_e	CHEBI:17746: D-xylonate	Codex (human verified)	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_ecto__L_e	CHEBI:27592: ectoine	Codex (human verified)	CHEBI:33575: carboxylic acid	automatic	carboxylic acids
+M_enter_e	CHEBI:4799: enterobactin	model	CHEBI:28855: enterobactin	automatic	siderophores
+M_etha_e	CHEBI:4880: ethanolamine	model	CHEBI:15734: primary alcohol	automatic	alcohols & aldehydes
+M_eths_e	CHEBI:42465: ethanesulfonic acid	model	CHEBI:33261: organosulfur compound	automatic	organosulfur compounds
+M_ethso3_e	CHEBI:42465: ethanesulfonic acid	model	CHEBI:33261: organosulfur compound	automatic	organosulfur compounds
+M_etoh_e	CHEBI:4879: ethanol	model	CHEBI:15734: primary alcohol	automatic	alcohols & aldehydes
+M_f6p_e	CHEBI:10375: β-D-fructofuranose 6-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_fad_e	CHEBI:4956: FAD	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_fald_e	CHEBI:5142: formaldehyde	model	CHEBI:17478: aldehyde	automatic	alcohols & aldehydes
+M_fcmcbtt_e			CHEBI:33892: iron coordination entity	Codex	siderophores
+M_fe2_e	CHEBI:13319: iron(2+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_fe3_e	CHEBI:13320: iron(3+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_fe3dcit_e			CHEBI:33892: iron coordination entity	Codex	other
+M_fe3dhbzs3_e			CHEBI:33892: iron coordination entity	Codex	siderophores
+M_fe3dhbzs_e			CHEBI:33892: iron coordination entity	Codex	siderophores
+M_fe3hox_e	CHEBI:4992: iron(III) hydroxamate	model	CHEBI:28163: iron(III) hydroxamate	automatic	siderophores
+M_fe3hox_un_e			CHEBI:24650: hydroxamic acid	Codex	siderophores
+M_fe3mcbtt_e			CHEBI:33892: iron coordination entity	Codex	siderophores
+M_fe3pyovd_kt_e			CHEBI:33892: iron coordination entity	Codex	siderophores
+M_feenter_e	CHEBI:4993: ferrienterobactin(3−)	model	CHEBI:84734: Fe(III)-complexed siderophore	automatic	siderophores
+M_feoxam_e	CHEBI:5044: ferrioxamine B	model	CHEBI:84734: Fe(III)-complexed siderophore	automatic	siderophores
+M_feoxam_un_e			CHEBI:24650: hydroxamic acid	Codex	siderophores
+M_fer_e	CHEBI:5046: trans-ferulic acid	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_fmn_e	CHEBI:4960: FMN	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_fol_e	CHEBI:5140: folic acid	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_for_e	CHEBI:14276: formate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_forglu_e	CHEBI:12502: N-formimidoyl-L-glutamate(2−)	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_frmd_e	CHEBI:48431: formimidic acid	model	CHEBI:35352: organonitrogen compound	automatic	organonitrogen compounds
+M_fru_e	CHEBI:5172: fructose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_frulys_e	CHEBI:63523: fructosyllysinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_fruur_e	CHEBI:24113: fructuronic acid	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_fuc__L_e	CHEBI:48204: aldehydo-L-fucose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_fuc_e			CHEBI:35381: monosaccharide	Codex (human verified)	simple sugars
+M_fum_e	CHEBI:22956: butenedioate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_fusa_e	CHEBI:5201: fusidic acid	model	CHEBI:35341: steroid	automatic	steroids
+M_g1p_e	CHEBI:4169: D-glucopyranose 1-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_g3pc_e	CHEBI:10646: choline alfoscerate	model	CHEBI:16247: phospholipid	automatic	lipids
+M_g3pe_e	CHEBI:10647: sn-glycero-3-phosphoethanolamine	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_g3pg_e	CHEBI:5457: glycerophosphoglycerol	model	CHEBI:16247: phospholipid	automatic	lipids
+M_g3pi_e	CHEBI:10645: 1-(sn-glycero-3-phospho)-1D-myo-inositol	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_g3ps_e	CHEBI:62013: glycerol 1-phosphoserine	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_g6p_B_e	CHEBI:10399: β-D-glucose 6-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_g6p_e	CHEBI:4170: D-glucopyranose 6-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_ga_e	CHEBI:5268: gallic acid	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_gal1p_e	CHEBI:4140: D-galactopyranose 1-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_gal_bD_e	CHEBI:10383: β-D-galactose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_gal_e	CHEBI:12936: D-galactose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_galam_e					other
+M_galct__D_e	CHEBI:4130: galactaric acid	model	CHEBI:33720: carbohydrate acid	automatic	carbohydrate derivatives
+M_galctn__D_e	CHEBI:24149: galactonic acid	model	CHEBI:33720: carbohydrate acid	automatic	carbohydrate derivatives
+M_galctn__L_e	CHEBI:37425: L-galactonic acid	model	CHEBI:33720: carbohydrate acid	automatic	carbohydrate derivatives
+M_galctr__D_e	CHEBI:4130: galactaric acid	model	CHEBI:33720: carbohydrate acid	automatic	carbohydrate derivatives
+M_galman4_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_galman6_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_galt_e	CHEBI:5251: galactitol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_galur_e	CHEBI:18024: D-galacturonic acid	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_gam6p_e	CHEBI:12962: D-glucosamine 6-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_gam_e	CHEBI:5417: glucosamine	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_gbbtn_e	CHEBI:12047: 4-(trimethylammonio)butanoate	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_gcald_e	CHEBI:131198: (Z)-1,2-ethenediol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_gdp_e	CHEBI:5212: GDP	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_glc__D_e	CHEBI:12965: D-glucose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_glc__aD_e	CHEBI:37625: aldehydo-D-glucose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_glcman4_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_glcman6_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_glcn__D_e	CHEBI:24266: gluconic acid	model	CHEBI:33720: carbohydrate acid	automatic	carbohydrate derivatives
+M_glcn_e	CHEBI:24266: gluconic acid	model	CHEBI:33720: carbohydrate acid	automatic	carbohydrate derivatives
+M_glcr_e	CHEBI:4155: D-glucaric acid	model	CHEBI:33720: carbohydrate acid	automatic	carbohydrate derivatives
+M_glcur1p_e	CHEBI:681: 1-phospho-α-D-glucuronic acid	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_glcur_e	CHEBI:24298: glucuronic acid	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_gln__L_e	CHEBI:32678: glutaminate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_glu__D_e	CHEBI:12979: D-glutamate(1−)	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_glu__L_e	CHEBI:14321: glutamate(1−)	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_glucan4_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_glucan6_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_glutar_e	CHEBI:24329: glutarate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_glx_e	CHEBI:5509: glyoxylic acid	model	CHEBI:17478: aldehyde	automatic	alcohols & aldehydes
+M_gly_asn__L_e	CHEBI:73888: Gly-Asn	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_gly_asp__L_e	CHEBI:73804: Gly-Asp	model	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_gly_cys_e			CHEBI:46761: dipeptide	Codex (human verified)	oligopeptides
+M_gly_e	CHEBI:32508: glycinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_gly_gln_e	CHEBI:73898: Gly-Gln	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_gly_glu__L_e	CHEBI:73784: Gly-Glu(1−)	Codex (human verified)	CHEBI:46761: dipeptide	Codex (human verified)	oligopeptides
+M_gly_leu_e			CHEBI:46761: dipeptide	Codex (human verified)	oligopeptides
+M_gly_met_e	CHEBI:74120: Gly-Met	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_gly_phe_e			CHEBI:46761: dipeptide	Codex (human verified)	oligopeptides
+M_gly_pro__L_e			CHEBI:46761: dipeptide	Codex (human verified)	oligopeptides
+M_gly_tyr_e			CHEBI:46761: dipeptide	Codex (human verified)	oligopeptides
+M_glyald_e	CHEBI:4186: D-glyceraldehyde	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_glyb_e	CHEBI:3073: glycine betaine	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_glyc2p_e	CHEBI:5451: glycerol 2-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_glyc3p_e	CHEBI:10648: sn-glycerol 3-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_glyc__R_e	CHEBI:24348: glyceric acid	model	CHEBI:33720: carbohydrate acid	automatic	carbohydrate derivatives
+M_glyc_e	CHEBI:5448: glycerol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_glyclt_e	CHEBI:5475: glycolic acid	model	CHEBI:15734: primary alcohol	automatic	alcohols & aldehydes
+M_glycol_e					other
+M_glygln_e	CHEBI:73898: Gly-Gln	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_glyglu_e	CHEBI:73784: Gly-Glu(1−)	Codex (human verified)	CHEBI:46761: dipeptide	Codex (human verified)	oligopeptides
+M_glygly_e	CHEBI:5504: glycylglycine	model	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_glyglygln_e			CHEBI:47923: tripeptide	Codex (human verified)	oligopeptides
+M_glymet_e	CHEBI:74120: Gly-Met	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_glyphe_e	CHEBI:73912: Gly-Phe	model	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_glyser_e	CHEBI:73516: Gly-Ser	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_gmp_e	CHEBI:5228: guanosine 5'-monophosphate	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_gsn_e	CHEBI:5564: guanosine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_gthox_e	CHEBI:7840: glutathione disulfide	model	CHEBI:35352: organonitrogen compound	automatic	organonitrogen compounds
+M_gthrd_e	CHEBI:5437: glutathione	model	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_gtp_e	CHEBI:5234: GTP	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_gua_e	CHEBI:5563: guanine	model	CHEBI:18282: nucleobase	automatic	nucleotides & deriv.
+M_gudac_e	CHEBI:16344: guanidinoacetic acid	Codex	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_gudptn_e					other
+M_guln__L_e	CHEBI:24462: gulonic acid	model	CHEBI:33720: carbohydrate acid	automatic	carbohydrate derivatives
+M_h2_e	CHEBI:5785: dihydrogen	model	CHEBI:138675: gas molecular entity	manual	gases
+M_h2co3_e	CHEBI:28976: carbonic acid	Codex (human verified)			other
+M_h2o2_e	CHEBI:5586: hydrogen peroxide	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_h2o_e	CHEBI:5585: water	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_h2s_e	CHEBI:5787: hydrogen sulfide	model	CHEBI:138675: gas molecular entity	manual	gases
+M_h_e	CHEBI:5584: hydron	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_ham_e	CHEBI:29772: hydroxyazanide	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_hco3_e	CHEBI:3401: carbonic acid	model			other
+M_hcys__L_e	CHEBI:66952: homocysteinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_hdca_e	CHEBI:14730: hexadecanoic acid	model	CHEBI:35366: fatty acid	automatic	fatty acids
+M_hdcea_e	CHEBI:32372: palmitoleate	Codex	CHEBI:28868: fatty acid anion	automatic	fatty acids
+M_hexs_e			CHEBI:33261: organosulfur compound	Codex	organosulfur compounds
+M_hg2_e	CHEBI:5714: mercury(2+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_hgentis_e	CHEBI:5755: homogentisic acid	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_hia_e			CHEBI:29067: carboxylic acid anion	Codex	carboxylic acids
+M_his__L_e	CHEBI:32529: histidinate(1−)	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_hisgly_e	CHEBI:73930: His-Gly	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_hishis_e	CHEBI:74051: His-His	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_hom__L_e	CHEBI:6246: L-homoserine	model	CHEBI:33709: amino acid	automatic	amino acids & deriv.
+M_hpta_e			CHEBI:28868: fatty acid anion	Codex (human verified)	fatty acids
+M_hqn_e	CHEBI:5793: hydroquinone	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_hxa_e	CHEBI:14398: hexanoate	model	CHEBI:58954: straight-chain saturated fatty acid anion	automatic	fatty acids
+M_hxan_e	CHEBI:5841: hypoxanthine	model	CHEBI:18282: nucleobase	automatic	nucleotides & deriv.
+M_ibt_e	CHEBI:11627: isobutyrate	model	CHEBI:58956: branched-chain saturated fatty acid anion	automatic	fatty acids
+M_ibtol_e					other
+M_icit_e	CHEBI:5998: isocitric acid	model	CHEBI:35681: secondary alcohol	automatic	alcohols & aldehydes
+M_id3acald_e	CHEBI:5902: indol-3-ylacetaldehyde	model	CHEBI:24828: indoles	automatic	aromatic compounds
+M_idon__L_e	CHEBI:21336: L-idonic acid	model	CHEBI:33720: carbohydrate acid	automatic	carbohydrate derivatives
+M_ile__L_e	CHEBI:32612: isoleucinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_imp_e	CHEBI:5849: IMP	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_ind3ac_e	CHEBI:5905: indole-3-acetic acid	model	CHEBI:24828: indoles	automatic	aromatic compounds
+M_indole_e	CHEBI:35581: indole	model	CHEBI:24828: indoles	automatic	aromatic compounds
+M_inost_e	CHEBI:24848: inositol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_ins_e	CHEBI:5927: inosine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_isetac_e	CHEBI:1157: isethionic acid	model	CHEBI:33261: organosulfur compound	automatic	organosulfur compounds
+M_isobuta_e	CHEBI:16135: isobutyric acid	Codex (human verified)	CHEBI:35366: fatty acid	automatic	fatty acids
+M_isocap_e			CHEBI:35366: fatty acid	Codex (human verified)	fatty acids
+M_istfrnA_e			CHEBI:33892: iron coordination entity	Codex	siderophores
+M_istfrnB_e			CHEBI:33892: iron coordination entity	Codex	siderophores
+M_istnt_e	CHEBI:1157: isethionic acid	model	CHEBI:33261: organosulfur compound	automatic	organosulfur compounds
+M_ival_e					other
+M_k_e	CHEBI:8345: potassium(1+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_lac__D_e	CHEBI:11001: (R)-lactate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_lac__L_e	CHEBI:11065: (S)-lactate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_lcts_e	CHEBI:10296: lactose	model	CHEBI:36233: disaccharide	automatic	simple sugars
+M_leu__D_e			CHEBI:33709: amino acid	manual	amino acids & deriv.
+M_leu__L_e	CHEBI:32627: leucinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_leuleu_e	CHEBI:6418: Leucyl-leucine	model	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_lipoate_e	CHEBI:14519: lipoate	model	CHEBI:30313: lipoate	automatic	cofactors
+M_lmn2_e	CHEBI:6363: laminarabiose	model	CHEBI:36233: disaccharide	automatic	simple sugars
+M_lnlc_e	CHEBI:6479: linoleic acid	model	CHEBI:35366: fatty acid	automatic	fatty acids
+M_lys__D_e	CHEBI:32556: D-lysinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_lys__L_e	CHEBI:32563: lysinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_lysglugly_e			CHEBI:47923: tripeptide	Codex (human verified)	oligopeptides
+M_lyx__L_e	CHEBI:62321: L-lyxopyranose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_m2but_e			CHEBI:35366: fatty acid	Codex (human verified)	fatty acids
+M_m4po_e	CHEBI:17847: p-cresol	Codex (human verified)	CHEBI:33853: phenols	automatic	aromatic compounds
+M_m_xyl_e	CHEBI:10590: m-xylene	model	CHEBI:27338: xylene	automatic	aromatic compounds
+M_madg_e	CHEBI:42974: methyl α-D-glucopyranoside	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_mal__D_e	CHEBI:11002: (R)-malate(2−)	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_mal__L_e	CHEBI:11066: (S)-malate(2−)	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_malt_e	CHEBI:6668: maltose	model	CHEBI:36233: disaccharide	automatic	simple sugars
+M_malthp_e	CHEBI:62010: maltoheptaose	model	CHEBI:50699: oligosaccharide (undefined)	automatic	oligosaccharides
+M_malthx_e	CHEBI:6667: maltohexaose	model	CHEBI:50699: oligosaccharide (undefined)	automatic	oligosaccharides
+M_maltpt_e	CHEBI:61952: α-maltopentaose	model	CHEBI:50699: oligosaccharide (undefined)	automatic	oligosaccharides
+M_malttr_e	CHEBI:6672: α-maltotriose	model	CHEBI:50699: oligosaccharide (undefined)	automatic	oligosaccharides
+M_maltttr_e	CHEBI:62974: cellotetraose	model	CHEBI:50699: oligosaccharide (undefined)	automatic	oligosaccharides
+M_man1p_e	CHEBI:4210: D-mannose 1-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_man6p_e	CHEBI:4211: D-mannose 6-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_man6pglyc_e	CHEBI:61001: 2-O-(6-phosphono-α-D-mannosyl)-D-glyceric acid	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_man_e	CHEBI:14575: mannose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_manb_e			CHEBI:36233: disaccharide	Codex (human verified)	simple sugars
+M_manglyc_e	CHEBI:851: 2-(α-D-mannosyl)-D-glyceric acid	model	CHEBI:33720: carbohydrate acid	automatic	carbohydrate derivatives
+M_mantr_e	CHEBI:62785: β-D-Manp-(1→4)-β-D-Manp-(1→4)-D-Manp	Codex (human verified)	CHEBI:50699: oligosaccharide (undefined)	automatic	oligosaccharides
+M_manttr_e	CHEBI:62973: β-D-Manp-(1→4)-β-D-Manp-(1→4)-β-D-Manp-(1→4)-D-Manp	model	CHEBI:50699: oligosaccharide (undefined)	automatic	oligosaccharides
+M_manur_e	CHEBI:30624: D-mannuronate	Codex (human verified)	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_mbdg_e			CHEBI:25299: methyl glucoside	Codex	carbohydrate derivatives
+M_mcbtt_e			CHEBI:24650: hydroxamic acid	Codex	siderophores
+M_melib_e	CHEBI:61827: β-melibiose	model	CHEBI:36233: disaccharide	automatic	simple sugars
+M_meoh_e	CHEBI:6816: methanol	model	CHEBI:15734: primary alcohol	automatic	alcohols & aldehydes
+M_met_L_ala__L_e			CHEBI:46761: dipeptide	Codex (human verified)	oligopeptides
+M_met__D_e	CHEBI:32637: D-methioninate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_met__L_e	CHEBI:32644: methioninate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_metglcur_e	CHEBI:183134: 1-O-methyl-beta-D-glucuronate	Codex	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_metox__R_e	CHEBI:49032: L-methionine (R)-S-oxide	Codex (human verified)	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_metox_e	CHEBI:6272: L-methionine S-oxide	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_metsox_R__L_e	CHEBI:49032: L-methionine (R)-S-oxide	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_metsox_S__L_e	CHEBI:6272: L-methionine S-oxide	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_mevR_e	CHEBI:36464: (R)-mevalonate	Codex (human verified)	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_mg2_e	CHEBI:6635: magnesium(2+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_minohp_e	CHEBI:10603: myo-inositol hexakisphosphate	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_mmet_e	CHEBI:67050: S-methyl-L-methioninate	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_mn2_e	CHEBI:21435: manganese(2+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_mnl1p_e	CHEBI:4205: D-mannitol 1-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_mnl_e	CHEBI:14574: mannitol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_mobd_e	CHEBI:6967: molybdate	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_mso3_e	CHEBI:6813: methanesulfonic acid	model	CHEBI:33261: organosulfur compound	automatic	organosulfur compounds
+M_mththf_e	CHEBI:44800: (2R,4S)-2-methyltetrahydrofuran-2,3,3,4-tetrol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_n2_e	CHEBI:7593: dinitrogen	model	CHEBI:138675: gas molecular entity	manual	gases
+M_n2o_e	CHEBI:7598: dinitrogen oxide	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_na1_e	CHEBI:9175: sodium(1+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_nac_e	CHEBI:7559: nicotinic acid	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_ncam_e	CHEBI:7556: nicotinamide	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_nh4_e	CHEBI:7435: ammonium	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_ni2_e	CHEBI:25517: nickel(2+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_nmn_e	CHEBI:7557: NMN zwitterion	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_no2_e	CHEBI:7585: nitrite	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_no3_e	CHEBI:14654: nitrate	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_no_e	CHEBI:7583: nitric oxide	model	CHEBI:138675: gas molecular entity	manual	gases
+M_nona_e	CHEBI:32361: nonanoate	model	CHEBI:58954: straight-chain saturated fatty acid anion	automatic	fatty acids
+M_novbcn_e	CHEBI:7644: novobiocin	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_o2_e	CHEBI:7860: dioxygen	model	CHEBI:138675: gas molecular entity	manual	gases
+M_o2s_e	CHEBI:7710: superoxide	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_oaa_e	CHEBI:12820: oxaloacetate(2−)	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_ocdca_e	CHEBI:25629: octadecanoate	model	CHEBI:58954: straight-chain saturated fatty acid anion	automatic	fatty acids
+M_ocdcea_e	CHEBI:7741: oleic acid	model	CHEBI:35366: fatty acid	automatic	fatty acids
+M_octa_e	CHEBI:25646: octanoate	model	CHEBI:58954: straight-chain saturated fatty acid anion	automatic	fatty acids
+M_octscoa_e					other
+M_orn__D_e	CHEBI:4220: D-ornithine	model	CHEBI:33709: amino acid	automatic	amino acids & deriv.
+M_orn__L_e	CHEBI:11448: ornithinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_orn_e	CHEBI:11448: ornithinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_orot_e	CHEBI:7787: orotic acid	model	CHEBI:39447: pyrimidines	automatic	nucleotides & deriv.
+M_oxa_e	CHEBI:132952: oxalate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_p_xyl_e	CHEBI:10633: p-xylene	model	CHEBI:27338: xylene	automatic	aromatic compounds
+M_pac_e	CHEBI:14779: phenylacetate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_pacald_e	CHEBI:8084: phenylacetaldehyde	model	CHEBI:17478: aldehyde	automatic	alcohols & aldehydes
+M_pala_e	CHEBI:7893: 6-O-α-D-glucopyranosyl-D-fructofuranose	model	CHEBI:36233: disaccharide	automatic	simple sugars
+M_pea_e					other
+M_peamn_e	CHEBI:8063: 2-phenylethylamine	model	CHEBI:22315: alkaloid	automatic	alkaloids
+M_peng_e	CHEBI:51354: benzylpenicillin(1−)	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_pentso3_e			CHEBI:33261: organosulfur compound	Codex	organosulfur compounds
+M_pep_e	CHEBI:8147: phosphoenolpyruvate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_phe__D_e			CHEBI:33709: amino acid	Codex (human verified)	amino acids & deriv.
+M_phe__L_e	CHEBI:32504: phenylalaninate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_phedca_e					other
+M_phehpa_e					other
+M_phehxa_e					other
+M_pheme_e	CHEBI:26355: heme b	model	CHEBI:30413: heme	automatic	cofactors
+M_phenol_e	CHEBI:8071: phenol	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_phenona_e					other
+M_pheocta_e					other
+M_phept_e					other
+M_phpyr_e	CHEBI:12821: keto-phenylpyruvate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_pi_e	CHEBI:7793: phosphate(3−)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_pime_e	CHEBI:133773: pimelate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_pnto__R_e	CHEBI:11008: (R)-pantothenate	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_ppa_e	CHEBI:17272: propionate	manual	CHEBI:28868: fatty acid anion	automatic	fatty acids
+M_ppal_e	CHEBI:8468: propanal	model	CHEBI:17478: aldehyde	automatic	alcohols & aldehydes
+M_ppap_e	CHEBI:8478: propanoyl phosphate	model	CHEBI:25710: organophosphorus compound	automatic	organophosphorus compounds
+M_ppat_e					other
+M_ppi_e	CHEBI:33017: diphosphate(1−)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_ppoh_e	CHEBI:8472: propan-1-ol	model	CHEBI:15734: primary alcohol	automatic	alcohols & aldehydes
+M_pppn_e	CHEBI:20186: 3-phenylpropionate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_ppt_e	CHEBI:8154: phosphonate(2−)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_prealg_MG_14_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_prealg_MG_23_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_prealg_MG_32_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_prealg_MG_41_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_prealginate_G_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_pro__D_e	CHEBI:32867: D-prolinate	Codex (human verified)	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_pro__L_e	CHEBI:32871: prolinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_progly_e	CHEBI:61695: L-prolylglycine	model	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_prohisglu_e			CHEBI:47923: tripeptide	Codex (human verified)	oligopeptides
+M_psclys_e	CHEBI:61425: psicosyllysine	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_pser__D_e	CHEBI:4218: O-phospho-D-serine	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_pser__L_e	CHEBI:7692: O-phospho-L-serine	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_psuri_e	CHEBI:17802: pseudouridine	Codex (human verified)	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_pta_e	CHEBI:14751: valerate	model	CHEBI:58954: straight-chain saturated fatty acid anion	automatic	fatty acids
+M_ptrc_e	CHEBI:8650: putrescine	model	CHEBI:88061: polyamine	automatic	polyamines
+M_ptsla_e			CHEBI:35366: fatty acid	Codex (human verified)	fatty acids
+M_pydam_e	CHEBI:8669: pyridoxamine	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_pydx_e	CHEBI:8667: pyridoxal	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_pydxn_e	CHEBI:8671: pyridoxine	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_pyovd_kt_e			CHEBI:16670: peptide	Codex	siderophores
+M_pyr_e	CHEBI:14987: pyruvate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_quin_e	CHEBI:15000: (−)-quinate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_r5p_e	CHEBI:10270: α-D-ribofuranose 5-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_raffin_e	CHEBI:8771: raffinose	model	CHEBI:50699: oligosaccharide (undefined)	automatic	oligosaccharides
+M_rbt_e	CHEBI:4230: ribitol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_rib__D_e	CHEBI:13011: D-ribose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_ribflv_e	CHEBI:8843: riboflavin	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_rmn_e	CHEBI:26546: rhamnose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_rnam_e	CHEBI:7337: N-ribosylnicotinamide	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_s_e	CHEBI:26833: sulfur atom	model	CHEBI:25585: nonmetal atom	automatic	inorganic ions & atoms
+M_salc_e	CHEBI:9006: salicylic acid	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_salchs2_e			CHEBI:33566: catechols	Codex	siderophores
+M_salchs2fe_e			CHEBI:33892: iron coordination entity	Codex	siderophores
+M_salchs4_e			CHEBI:33566: catechols	Codex	siderophores
+M_salchs4fe_e			CHEBI:33892: iron coordination entity	Codex	siderophores
+M_salchsx_e					other
+M_salcn_e	CHEBI:9002: salicin	model	CHEBI:15734: primary alcohol	automatic	alcohols & aldehydes
+M_sbt__D_e	CHEBI:9201: glucitol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_sel_e	CHEBI:15075: selenate	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_ser__D_e	CHEBI:32840: D-serinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_ser__L_e	CHEBI:32845: serinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_serglugly_e			CHEBI:47923: tripeptide	Codex (human verified)	oligopeptides
+M_sheme_e	CHEBI:9166: siroheme	model	CHEBI:30413: heme	automatic	cofactors
+M_skm_e	CHEBI:15083: shikimate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_slnt_e	CHEBI:9090: selenite(2−)	model	CHEBI:24835: inorganic molecular entity	Codex (human verified)	inorganic ions & atoms
+M_so3_e	CHEBI:15139: sulfite	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_so4_e	CHEBI:9335: sulfate	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_spmd_e	CHEBI:9218: spermidine	model	CHEBI:88061: polyamine	automatic	polyamines
+M_srb__L_e	CHEBI:17266: L-sorbose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_starch_e	CHEBI:9251: starch	model	CHEBI:37163: glucan (undefined)	automatic	oligosaccharides
+M_stfrnA_e			CHEBI:50665: tricarboxylic acid amide	Codex	siderophores
+M_stfrnB_e			CHEBI:50665: tricarboxylic acid amide	Codex	siderophores
+M_succ_e	CHEBI:15125: succinate(2−)	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_sucr_e	CHEBI:9314: sucrose	model	CHEBI:36233: disaccharide	automatic	simple sugars
+M_sula_e	CHEBI:34987: sulfoacetic acid	model	CHEBI:33576: sulfur-containing carboxylic acid	automatic	carboxylic acids
+M_sulfac_e	CHEBI:34987: sulfoacetic acid	model	CHEBI:33576: sulfur-containing carboxylic acid	automatic	carboxylic acids
+M_tag160_e	CHEBI:77393: tripalmitin	Codex (human verified)	CHEBI:35741: glycerolipid	automatic	lipids
+M_tag180_e	CHEBI:45956: tristearoylglycerol	Codex (human verified)	CHEBI:35741: glycerolipid	automatic	lipids
+M_tag181d9_e	CHEBI:53753: triolein	Codex	CHEBI:35741: glycerolipid	automatic	lipids
+M_tag182d9d12_e	CHEBI:75844: 1,2,3-trilinoleoylglycerol	Codex	CHEBI:35741: glycerolipid	automatic	lipids
+M_tag__D_e	CHEBI:13023: D-tagatose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_tagur_e	CHEBI:21099: D-tagaturonic acid	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_tartr__D_e	CHEBI:446: D-tartaric acid	model	CHEBI:33720: carbohydrate acid	automatic	carbohydrate derivatives
+M_tartr__L_e	CHEBI:358: L-tartaric acid	model	CHEBI:33720: carbohydrate acid	automatic	carbohydrate derivatives
+M_taur_e	CHEBI:9406: taurine	model	CHEBI:35352: organonitrogen compound	automatic	organonitrogen compounds
+M_tcb_e	CHEBI:45969: tricarballylic acid	model	CHEBI:33575: carboxylic acid	automatic	carboxylic acids
+M_tcynt_e	CHEBI:9550: thiocyanic acid	model	CHEBI:33261: organosulfur compound	automatic	organosulfur compounds
+M_tet_e	CHEBI:15226: tetrathionate(2−)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_tgt_e			CHEBI:35381: monosaccharide	Codex (human verified)	simple sugars
+M_thm_e	CHEBI:33283: thiamine(1+) chloride	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_thr__L_e	CHEBI:32832: threoninate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_thrp_e	CHEBI:21967: O-phospho-L-threonine	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_thym_e	CHEBI:9580: thymine	model	CHEBI:18282: nucleobase	automatic	nucleotides & deriv.
+M_thymd_e	CHEBI:9579: thymidine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_tma_e	CHEBI:9732: trimethylamine	model	CHEBI:35352: organonitrogen compound	automatic	organonitrogen compounds
+M_tmam_e	CHEBI:58389: trimethylammonium	Codex (human verified)	CHEBI:35352: organonitrogen compound	Codex	organonitrogen compounds
+M_tmanur_e					other
+M_tmao_e	CHEBI:9733: trimethylamine N-oxide	model	CHEBI:35352: organonitrogen compound	Codex	organonitrogen compounds
+M_tnt_e					other
+M_tol_e	CHEBI:9624: toluene	model	CHEBI:27024: toluenes	automatic	aromatic compounds
+M_tre6p_e	CHEBI:10201: α,α-trehalose 6-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_tre_e	CHEBI:27082: trehalose	model	CHEBI:36233: disaccharide	automatic	simple sugars
+M_trp__L_e	CHEBI:32727: tryptophanate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_tsul_e	CHEBI:9569: thiosulfate(2−)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_ttdca_e	CHEBI:30807: tetradecanoate	Codex (human verified)	CHEBI:58954: straight-chain saturated fatty acid anion	automatic	fatty acids
+M_ttdcea_e			CHEBI:28868: fatty acid anion	Codex (human verified)	fatty acids
+M_tton_e	CHEBI:9749: trithionate(2−)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_ttrcyc_e	CHEBI:9474: tetracycline	model	CHEBI:17087: ketone	automatic	ketones
+M_tym_e	CHEBI:9799: tyramine	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_tyr__D_e			CHEBI:33709: amino acid	manual	amino acids & deriv.
+M_tyr__L_e	CHEBI:32784: tyrosinate(1−)	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_tyrp_e	CHEBI:8171: O4-phospho-L-tyrosine	model	CHEBI:33709: amino acid	automatic	amino acids & deriv.
+M_uaccg_e	CHEBI:9818: UDP-N-acetyl-3-O-(1-carboxyvinyl)-D-glucosamine	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_uacgam_e	CHEBI:9823: UDP-N-acetyl-α-D-glucosamine	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_udcpdp_e	CHEBI:53042: undecaprenyl diphosphate	model	CHEBI:16247: phospholipid	automatic	lipids
+M_udcpp_e	CHEBI:9864: undecaprenyl dihydrogen phosphate	model	CHEBI:16247: phospholipid	automatic	lipids
+M_udpacgal_e	CHEBI:9820: UDP-N-acetyl-D-galactosamine	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_udpg_e	CHEBI:9845: UDP-D-glucose	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_udpgal_e	CHEBI:9811: UDP-D-galactose	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_udpglcur_e	CHEBI:9846: UDP-α-D-glucuronic acid	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_ump_e	CHEBI:57865: uridine 5'-monophosphate(2−)	model	CHEBI:39447: pyrimidines	automatic	nucleotides & deriv.
+M_ura_e	CHEBI:9882: uracil	model	CHEBI:18282: nucleobase	automatic	nucleotides & deriv.
+M_urate_e	CHEBI:27216: urate(2−)	model	CHEBI:26401: purines	automatic	nucleotides & deriv.
+M_urea_e	CHEBI:9888: urea	model	CHEBI:16199: urea	automatic	urea & deriv.
+M_uri_e	CHEBI:9893: uridine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_vacc_e			CHEBI:28868: fatty acid anion	Codex (human verified)	fatty acids
+M_val__D_e			CHEBI:33709: amino acid	manual	amino acids & deriv.
+M_val__L_e	CHEBI:32859: valinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_vanln_e	CHEBI:1842: vanillin	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_vanlt_e	CHEBI:9933: vanillic acid	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_xan_e	CHEBI:15318: xanthine	model	CHEBI:18282: nucleobase	automatic	nucleotides & deriv.
+M_xmp_e	CHEBI:10067: 5'-xanthylic acid	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_xtsn_e	CHEBI:10066: xanthosine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_xyl3_e	CHEBI:62797: β-D-Xylp-(1→4)-β-D-Xylp-(1→4)-β-D-Xylp	model	CHEBI:50699: oligosaccharide (undefined)	automatic	oligosaccharides
+M_xyl__D_e	CHEBI:65327: D-xylose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_xylan4_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_xylan8_e			CHEBI:50699: oligosaccharide	Codex (human verified)	oligosaccharides
+M_xylb_e	CHEBI:10080: xylobiose	model	CHEBI:36233: disaccharide	automatic	simple sugars
+M_xylu__L_e	CHEBI:27353: xylulose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_zn2_e	CHEBI:10113: zinc(2+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms

@@ -1,0 +1,625 @@
+agora_id	chebi id	chebi id source	chebi class	chebi class source	self defined super class
+M_12ppd_S__91__e__93__	CHEBI:440: (S)-propane-1,2-diol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_1hibup_S__91__e__93__					other
+M_1hibupglu_S__91__e__93__					other
+M_1hmdgluc__91__e__93__					other
+M_1ohmdz__91__e__93__					other
+M_26dap_M__91__e__93__	CHEBI:10598: meso-2,6-diaminopimelic acid	model	CHEBI:33709: amino acid	automatic	amino acids & deriv.
+M_2ddglcn__91__e__93__	CHEBI:1059: 2-dehydro-3-deoxy-D-gluconic acid	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_2dmmq8__91__e__93__					other
+M_2hatvacid__91__e__93__					other
+M_2hatvacidgluc__91__e__93__					other
+M_2hatvlac__91__e__93__					other
+M_2hatvlacgluc__91__e__93__					other
+M_2hibup_S__91__e__93__					other
+M_2hibupglu_S__91__e__93__					other
+M_2obut__91__e__93__	CHEBI:1250: 2-oxobutanoic acid	model	CHEBI:35366: fatty acid	automatic	fatty acids
+M_2oh_cbz__91__e__93__					other
+M_2oh_cbz_glc__91__e__93__					other
+M_2oh_mtz__91__e__93__					other
+M_2oh_mtz_glc__91__e__93__					other
+M_2omfuc__91__e__93__					other
+M_2omxyl__91__e__93__					other
+M_3ddlhept__91__e__93__					other
+M_3dhchol__91__e__93__					other
+M_3hibup_S__91__e__93__					other
+M_3hibupglu_S__91__e__93__					other
+M_3meacmp__91__e__93__					other
+M_3mop__91__e__93__					other
+M_3oh_cbz__91__e__93__					other
+M_3oh_cbz_glc__91__e__93__					other
+M_3oh_dlor__91__e__93__					other
+M_3oh_dlor_glc__91__e__93__					other
+M_3oh_mdea__91__e__93__					other
+M_3oh_mdea_glc__91__e__93__					other
+M_3oh_mxn__91__e__93__					other
+M_3oh_mxn_glc__91__e__93__					other
+M_4abut__91__e__93__	CHEBI:11961: γ-aminobutyrate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_4dh_tpno_1glc__91__e__93__					other
+M_4dh_tpno__91__e__93__					other
+M_4hmdgluc__91__e__93__					other
+M_4hphac__91__e__93__	CHEBI:31128: 4-hydroxyphenyl acetate	model	CHEBI:33853: phenols	Codex	aromatic compounds
+M_4hpro_LT__91__e__93__	CHEBI:62978: 4-hydroxyprolinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_4oh_dcf__91__e__93__					other
+M_4oh_dcf_glc__91__e__93__					other
+M_4oh_kp__91__e__93__					other
+M_4oh_kp_glc__91__e__93__					other
+M_4oh_levole__91__e__93__					other
+M_4oh_levole_glc__91__e__93__					other
+M_4oh_meth__91__e__93__					other
+M_4oh_meth_glc__91__e__93__					other
+M_4oh_propl__91__e__93__					other
+M_4oh_propl_glc__91__e__93__					other
+M_4oh_trz__91__e__93__					other
+M_4oh_trz_glc__91__e__93__					other
+M_4oh_vcz__91__e__93__					other
+M_4oh_vcz_glc__91__e__93__					other
+M_4ohmdz__91__e__93__					other
+M_5oh_sulfp__91__e__93__					other
+M_5oh_sulfp_glc__91__e__93__					other
+M_5ohfvs__91__e__93__					other
+M_5ohfvsglu__91__e__93__					other
+M_6bhglz__91__e__93__					other
+M_6bhglzglc__91__e__93__					other
+M_6ohfvs__91__e__93__					other
+M_6ohfvsglu__91__e__93__					other
+M_7bhglz__91__e__93__					other
+M_7bhglzglc__91__e__93__					other
+M_7ocholate__91__e__93__					other
+M_7oh_efv__91__e__93__					other
+M_7oh_efv_glc__91__e__93__					other
+M_814dioh_efv__91__e__93__					other
+M_814dioh_efv_glc__91__e__93__					other
+M_8oh_efv__91__e__93__					other
+M_8oh_efv_glc__91__e__93__					other
+M_C02528__91__e__93__					other
+M_HC02194__91__e__93__					other
+M_Lcystin__91__e__93__					other
+M_N_oh_phtn__91__e__93__					other
+M_N_oh_phtn_glc__91__e__93__					other
+M_R_6oh_warf__91__e__93__					other
+M_R_6oh_warf_glc__91__e__93__					other
+M_R_7oh_warf__91__e__93__					other
+M_R_7oh_warf_glc__91__e__93__					other
+M_R_8oh_warf__91__e__93__					other
+M_R_8oh_warf_glc__91__e__93__					other
+M_S_4oh_warf__91__e__93__					other
+M_S_4oh_warf_glc__91__e__93__					other
+M_S_6oh_warf__91__e__93__					other
+M_S_6oh_warf_glc__91__e__93__					other
+M_Ser_Thr__91__e__93__					other
+M_T_antigen__91__e__93__					other
+M_Tn_antigen__91__e__93__					other
+M_Tyr_ggn__91__e__93__					other
+M_ac__91__e__93__	CHEBI:13704: acetate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_ac_amn_b_gly__91__e__93__					other
+M_ac_amn_b_gly_glc__91__e__93__					other
+M_acald__91__e__93__	CHEBI:2383: acetaldehyde	model	CHEBI:17478: aldehyde	automatic	alcohols & aldehydes
+M_acerA__91__e__93__					other
+M_acgal__91__e__93__	CHEBI:7201: N-acetylgalactosamine	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_acgalglcur__91__e__93__					other
+M_acgalidour2s__91__e__93__					other
+M_acgalidour__91__e__93__					other
+M_acgam__91__e__93__	CHEBI:7123: aldehydo-N-acetyl-D-glucosamine	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_acmp__91__e__93__					other
+M_acmp_glc__91__e__93__					other
+M_acmpglu__91__e__93__					other
+M_acnam__91__e__93__	CHEBI:58705: N-acetyl-β-neuraminate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_adchac__91__e__93__					other
+M_ade__91__e__93__	CHEBI:2470: adenine	model	CHEBI:18282: nucleobase	automatic	nucleotides & deriv.
+M_adn__91__e__93__	CHEBI:2472: adenosine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_adocbl__91__e__93__					other
+M_ala_D__91__e__93__	CHEBI:32435: D-alaninate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_ala_L__91__e__93__	CHEBI:32439: alaninate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_alaasp__91__e__93__					other
+M_alagln__91__e__93__					other
+M_alaglu__91__e__93__					other
+M_alagly__91__e__93__	CHEBI:73757: Ala-Gly	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_alahis__91__e__93__	CHEBI:73771: Ala-His	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_alaleu__91__e__93__	CHEBI:73770: Ala-Leu	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_alathr__91__e__93__	CHEBI:73762: Ala-Thr	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_algin__91__e__93__					other
+M_alpz_4oh__91__e__93__					other
+M_alpz_4oh_glc__91__e__93__					other
+M_alpz_aoh__91__e__93__					other
+M_alpz_aoh_glc__91__e__93__					other
+M_am14__91__e__93__					other
+M_am14_glc__91__e__93__					other
+M_am1ccs__91__e__93__					other
+M_am1cglc__91__e__93__					other
+M_am5__91__e__93__					other
+M_am5_glc__91__e__93__					other
+M_am6__91__e__93__					other
+M_am6_glc__91__e__93__					other
+M_amio__91__e__93__					other
+M_amio_c__91__e__93__					other
+M_amio_c_glc__91__e__93__					other
+M_amio_glc__91__e__93__					other
+M_amn_b_gly__91__e__93__					other
+M_amn_b_gly_glc__91__e__93__					other
+M_amntd_m6__91__e__93__					other
+M_amntd_m6_glc__91__e__93__					other
+M_amylopect900__91__e__93__					other
+M_amylose300__91__e__93__					other
+M_apio_D__91__e__93__					other
+M_arab_D__91__e__93__	CHEBI:46994: D-arabinopyranose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_arab_L__91__e__93__	CHEBI:6182: aldehydo-L-arabinose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_arabinan101__91__e__93__					other
+M_arabinogal__91__e__93__					other
+M_arabinoxyl__91__e__93__					other
+M_arabttr__91__e__93__					other
+M_arbt__91__e__93__	CHEBI:2806: hydroquinone O-β-D-glucopyranoside	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_arg_L__91__e__93__	CHEBI:32695: argininate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_asn_L__91__e__93__	CHEBI:32660: asparaginate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_asp_L__91__e__93__	CHEBI:132943: aspartate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_atvacid__91__e__93__					other
+M_atvacylgluc__91__e__93__					other
+M_atvethgluc__91__e__93__					other
+M_atvlac__91__e__93__					other
+M_atvlacgluc__91__e__93__					other
+M_bglc__91__e__93__					other
+M_bhpm__91__e__93__					other
+M_bhpm_glc__91__e__93__					other
+M_bilr_355__91__e__93__					other
+M_bilr_M10__91__e__93__					other
+M_bilr_M12__91__e__93__					other
+M_bilr_M14__91__e__93__					other
+M_bilr_M15__91__e__93__					other
+M_bilr_M16__91__e__93__					other
+M_bilr_M7__91__e__93__					other
+M_brv__91__e__93__					other
+M_bsn__91__e__93__					other
+M_bsn_glc__91__e__93__					other
+M_but__91__e__93__	CHEBI:17968: butyrate	manual	CHEBI:28868: fatty acid anion	automatic	fatty acids
+M_butam__91__e__93__					other
+M_bvu__91__e__93__					other
+M_bz__91__e__93__	CHEBI:13879: benzoate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_bz_glc__91__e__93__					other
+M_bzam__91__e__93__					other
+M_ca2__91__e__93__	CHEBI:3308: calcium(2+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_caribup_s__91__e__93__					other
+M_caribupglu_S__91__e__93__					other
+M_cbl1__91__e__93__					other
+M_cbz__91__e__93__					other
+M_cbz_glc__91__e__93__					other
+M_cd6168__91__e__93__					other
+M_cd6168_glc__91__e__93__					other
+M_cellb__91__e__93__	CHEBI:10358: β-cellobiose	model	CHEBI:36233: disaccharide	automatic	simple sugars
+M_cgly__91__e__93__	CHEBI:4047: L-cysteinylglycine	model	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_chor__91__e__93__	CHEBI:3677: chorismic acid	model	CHEBI:33575: carboxylic acid	automatic	carboxylic acids
+M_cit__91__e__93__	CHEBI:133748: citrate anion	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_cl__91__e__93__	CHEBI:3616: chloride	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_clcxb__91__e__93__					other
+M_clcxb_c__91__e__93__					other
+M_clcxb_c_glc__91__e__93__					other
+M_clcxb_glc__91__e__93__					other
+M_clobi_c__91__e__93__					other
+M_clobi_glc__91__e__93__					other
+M_co2__91__e__93__	CHEBI:3283: carbon dioxide	model	CHEBI:138675: gas molecular entity	automatic	gases
+M_cobalt2__91__e__93__	CHEBI:23337: cobalt(2+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_core2__91__e__93__					other
+M_core3__91__e__93__					other
+M_core4__91__e__93__					other
+M_core5__91__e__93__					other
+M_core6__91__e__93__					other
+M_core7__91__e__93__					other
+M_core8__91__e__93__					other
+M_crvsm1__91__e__93__					other
+M_crvsm23__91__e__93__					other
+M_cspg_a__91__e__93__					other
+M_cspg_a_degr__91__e__93__					other
+M_cspg_ab_rest__91__e__93__					other
+M_cspg_b__91__e__93__					other
+M_cspg_b_degr__91__e__93__					other
+M_cspg_c__91__e__93__					other
+M_cspg_c_degr__91__e__93__					other
+M_cspg_c_rest__91__e__93__					other
+M_cu2__91__e__93__	CHEBI:20882: copper(2+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_cvm1gluc__91__e__93__					other
+M_cvm23gluc__91__e__93__					other
+M_cys_L__91__e__93__	CHEBI:32456: cysteinate(1−)	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_cytd__91__e__93__	CHEBI:4053: cytidine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_daa__91__e__93__					other
+M_daa_glc__91__e__93__					other
+M_dad_2__91__e__93__	CHEBI:4405: 2'-deoxyadenosine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_dcf__91__e__93__					other
+M_dcf_glc__91__e__93__					other
+M_dcyt__91__e__93__	CHEBI:4407: 2'-deoxycytidine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_ddea__91__e__93__					other
+M_ddea_glc__91__e__93__					other
+M_des_astzl__91__e__93__					other
+M_des_astzl_glc__91__e__93__					other
+M_dextran40__91__e__93__					other
+M_dextrin__91__e__93__	CHEBI:4468: dextrin	model	CHEBI:37163: glucan (undefined)	automatic	oligosaccharides
+M_dfdcytd__91__e__93__					other
+M_dfduri__91__e__93__					other
+M_dgchol__91__e__93__					other
+M_dgsn__91__e__93__	CHEBI:4412: 2'-deoxyguanosine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_digitoxin__91__e__93__					other
+M_digoxin__91__e__93__					other
+M_digoxin_glc__91__e__93__					other
+M_dihydro_digitoxin__91__e__93__					other
+M_dihydro_digoxin__91__e__93__					other
+M_din__91__e__93__	CHEBI:4413: 2'-deoxyinosine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_dlb__91__e__93__					other
+M_dlb_glc__91__e__93__					other
+M_dms__91__e__93__	CHEBI:4611: dimethyl sulfide	model	CHEBI:33261: organosulfur compound	automatic	organosulfur compounds
+M_dmso__91__e__93__	CHEBI:4612: dimethyl sulfoxide	model	CHEBI:33261: organosulfur compound	automatic	organosulfur compounds
+M_dnpz_5des__91__e__93__					other
+M_dnpz_6des__91__e__93__					other
+M_dnpz_m11__91__e__93__					other
+M_dnpz_m12__91__e__93__					other
+M_dnpz_m13__91__e__93__					other
+M_dnpz_m14__91__e__93__					other
+M_dnpz_m9__91__e__93__					other
+M_doh_etr__91__e__93__					other
+M_doh_etr_glc__91__e__93__					other
+M_doh_vcz__91__e__93__					other
+M_doh_vcz_glc__91__e__93__					other
+M_dopa__91__e__93__	CHEBI:1764: dopamine	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_drib__91__e__93__	CHEBI:90761: 2-deoxy-D-ribofuranose	model	CHEBI:23639: deoxy sugar	automatic	carbohydrate derivatives
+M_dsT_antigen__91__e__93__					other
+M_duri__91__e__93__	CHEBI:4434: 2'-deoxyuridine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_dxo__91__e__93__					other
+M_dxo_glc__91__e__93__					other
+M_efv__91__e__93__					other
+M_efv_glc__91__e__93__					other
+M_eltr__91__e__93__					other
+M_eltr_glc__91__e__93__					other
+M_eltr_m3__91__e__93__					other
+M_eltr_m4__91__e__93__					other
+M_estradiol__91__e__93__					other
+M_estradiolglc__91__e__93__					other
+M_estriol__91__e__93__					other
+M_estriolglc__91__e__93__					other
+M_estrone__91__e__93__					other
+M_estroneglc__91__e__93__					other
+M_etoh__91__e__93__	CHEBI:4879: ethanol	model	CHEBI:15734: primary alcohol	automatic	alcohols & aldehydes
+M_eztmb__91__e__93__					other
+M_eztmb_glc__91__e__93__					other
+M_f1a__91__e__93__					other
+M_fe2__91__e__93__	CHEBI:13319: iron(2+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_fe3__91__e__93__	CHEBI:13320: iron(3+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_fol__91__e__93__	CHEBI:5140: folic acid	model	CHEBI:83821: amino acid derivative	automatic	amino acids & deriv.
+M_for__91__e__93__	CHEBI:14276: formate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_fru__91__e__93__	CHEBI:5172: fructose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_fuc_L__91__e__93__	CHEBI:48204: aldehydo-L-fucose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_fum__91__e__93__	CHEBI:22956: butenedioate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_fvs__91__e__93__					other
+M_fvsgluc__91__e__93__					other
+M_fvstet__91__e__93__					other
+M_fvstetglu__91__e__93__					other
+M_gal__91__e__93__	CHEBI:12936: D-galactose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_galactan__91__e__93__					other
+M_galmannan__91__e__93__					other
+M_galt__91__e__93__	CHEBI:5251: galactitol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_galur__91__e__93__	CHEBI:18024: D-galacturonic acid	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_gam26s__91__e__93__					other
+M_gam__91__e__93__	CHEBI:5417: glucosamine	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_glc3meacp__91__e__93__					other
+M_glc_D__91__e__93__	CHEBI:12965: D-glucose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_glcmannan__91__e__93__					other
+M_glcur__91__e__93__	CHEBI:24298: glucuronic acid	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_gln_L__91__e__93__	CHEBI:32678: glutaminate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_gltmn__91__e__93__					other
+M_gltmn_glc__91__e__93__					other
+M_glu_L__91__e__93__	CHEBI:14321: glutamate(1−)	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_gly__91__e__93__	CHEBI:32508: glycinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_glyasn__91__e__93__					other
+M_glyasp__91__e__93__					other
+M_glyc3p__91__e__93__	CHEBI:10648: sn-glycerol 3-phosphate	model	CHEBI:63299: carbohydrate derivative	automatic	carbohydrate derivatives
+M_glyc__91__e__93__	CHEBI:5448: glycerol	model	CHEBI:26191: polyol	automatic	alcohols & aldehydes
+M_glycys__91__e__93__					other
+M_glygln__91__e__93__	CHEBI:73898: Gly-Gln	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_glyglu__91__e__93__	CHEBI:73784: Gly-Glu(1−)	Codex (human verified)	CHEBI:46761: dipeptide	Codex (human verified)	oligopeptides
+M_glygn2__91__e__93__					other
+M_glygn4__91__e__93__					other
+M_glygn5__91__e__93__					other
+M_glyleu__91__e__93__					other
+M_glymet__91__e__93__	CHEBI:74120: Gly-Met	Codex (human verified)	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_glyphe__91__e__93__	CHEBI:73912: Gly-Phe	model	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_glypro__91__e__93__					other
+M_glytyr__91__e__93__					other
+M_gmfl__91__e__93__					other
+M_gmfl_glc__91__e__93__					other
+M_gmfl_mIII__91__e__93__					other
+M_gmfl_mIII_glc__91__e__93__					other
+M_gmfl_mII__91__e__93__					other
+M_gmfl_mII_glc__91__e__93__					other
+M_gmfl_mI__91__e__93__					other
+M_gmfl_mI_glc__91__e__93__					other
+M_gncore1__91__e__93__					other
+M_gncore2__91__e__93__					other
+M_gsn__91__e__93__	CHEBI:5564: guanosine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_gtacmp__91__e__93__					other
+M_gthox__91__e__93__	CHEBI:7840: glutathione disulfide	model	CHEBI:35352: organonitrogen compound	automatic	organonitrogen compounds
+M_gthrd__91__e__93__	CHEBI:5437: glutathione	model	CHEBI:25676: oligopeptide	automatic	oligopeptides
+M_gua__91__e__93__	CHEBI:5563: guanine	model	CHEBI:18282: nucleobase	automatic	nucleotides & deriv.
+M_gulur__91__e__93__					other
+M_h2__91__e__93__	CHEBI:5785: dihydrogen	model	CHEBI:138675: gas molecular entity	manual	gases
+M_h2o__91__e__93__	CHEBI:5585: water	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_h2s__91__e__93__	CHEBI:5787: hydrogen sulfide	model	CHEBI:138675: gas molecular entity	manual	gases
+M_h__91__e__93__	CHEBI:5584: hydron	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_ha__91__e__93__					other
+M_ha_deg1__91__e__93__					other
+M_ha_pre1__91__e__93__					other
+M_his_L__91__e__93__	CHEBI:32529: histidinate(1−)	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_homogal__91__e__93__					other
+M_hspg__91__e__93__					other
+M_hspg_degr_10__91__e__93__					other
+M_hspg_degr_11__91__e__93__					other
+M_hspg_degr_12__91__e__93__					other
+M_hspg_degr_13__91__e__93__					other
+M_hspg_degr_14__91__e__93__					other
+M_hspg_degr_15__91__e__93__					other
+M_hspg_degr_1__91__e__93__					other
+M_hspg_degr_2__91__e__93__					other
+M_hspg_degr_3__91__e__93__					other
+M_hspg_degr_4__91__e__93__					other
+M_hspg_degr_5__91__e__93__					other
+M_hspg_degr_6__91__e__93__					other
+M_hspg_degr_7__91__e__93__					other
+M_hspg_degr_8__91__e__93__					other
+M_hspg_degr_9__91__e__93__					other
+M_hspg_rest__91__e__93__					other
+M_hst_37_diglc__91__e__93__					other
+M_hst_3_glc__91__e__93__					other
+M_hst_3_s__91__e__93__					other
+M_hst_3glc_7s__91__e__93__					other
+M_hst_7_glc__91__e__93__					other
+M_hst_7_s__91__e__93__					other
+M_hst_7glc_3s__91__e__93__					other
+M_hst__91__e__93__					other
+M_hxan__91__e__93__	CHEBI:5841: hypoxanthine	model	CHEBI:18282: nucleobase	automatic	nucleotides & deriv.
+M_ibup_S__91__e__93__					other
+M_ibupgluc__91__e__93__					other
+M_idour__91__e__93__					other
+M_ile_L__91__e__93__	CHEBI:32612: isoleucinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_imn__91__e__93__					other
+M_imn_glc__91__e__93__					other
+M_indole__91__e__93__	CHEBI:35581: indole	model	CHEBI:24828: indoles	automatic	aromatic compounds
+M_ins__91__e__93__	CHEBI:5927: inosine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_inulin__91__e__93__					other
+M_inv__91__e__93__					other
+M_inv_m1__91__e__93__					other
+M_isetac__91__e__93__	CHEBI:1157: isethionic acid	model	CHEBI:33261: organosulfur compound	automatic	organosulfur compounds
+M_isobut__91__e__93__					other
+M_isocapr__91__e__93__					other
+M_isochol__91__e__93__					other
+M_isosorbide_5mn__91__e__93__					other
+M_isosorbide_5mn_glc__91__e__93__					other
+M_isoval__91__e__93__					other
+M_k__91__e__93__	CHEBI:8345: potassium(1+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_kdo__91__e__93__					other
+M_kesto__91__e__93__					other
+M_kestopt__91__e__93__					other
+M_kestottr__91__e__93__					other
+M_kprofen__91__e__93__					other
+M_kprofen_glc__91__e__93__					other
+M_lac_D__91__e__93__	CHEBI:11001: (R)-lactate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_lac_L__91__e__93__	CHEBI:11065: (S)-lactate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_lactl__91__e__93__					other
+M_lanost__91__e__93__					other
+M_lcts__91__e__93__	CHEBI:10296: lactose	model	CHEBI:36233: disaccharide	automatic	simple sugars
+M_leu_L__91__e__93__	CHEBI:32627: leucinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_levan1000__91__e__93__					other
+M_levanb__91__e__93__					other
+M_levanttr__91__e__93__					other
+M_levantttr__91__e__93__					other
+M_lichn__91__e__93__					other
+M_lmn2__91__e__93__	CHEBI:6363: laminarabiose	model	CHEBI:36233: disaccharide	automatic	simple sugars
+M_lmn30__91__e__93__					other
+M_lst4exp__91__e__93__					other
+M_lstn1gluc__91__e__93__					other
+M_lstn__91__e__93__					other
+M_lstnm4__91__e__93__					other
+M_lstnm7__91__e__93__					other
+M_lys_L__91__e__93__	CHEBI:32563: lysinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_malt__91__e__93__	CHEBI:6668: maltose	model	CHEBI:36233: disaccharide	automatic	simple sugars
+M_malthx__91__e__93__	CHEBI:6667: maltohexaose	model	CHEBI:50699: oligosaccharide (undefined)	automatic	oligosaccharides
+M_malttr__91__e__93__	CHEBI:6672: α-maltotriose	model	CHEBI:50699: oligosaccharide (undefined)	automatic	oligosaccharides
+M_man__91__e__93__	CHEBI:14575: mannose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_mannan__91__e__93__					other
+M_mannur__91__e__93__					other
+M_mantr__91__e__93__	CHEBI:62785: β-D-Manp-(1→4)-β-D-Manp-(1→4)-D-Manp	Codex (human verified)	CHEBI:50699: oligosaccharide (undefined)	automatic	oligosaccharides
+M_mdz__91__e__93__					other
+M_mdz_glc__91__e__93__					other
+M_mdzglc__91__e__93__					other
+M_melib__91__e__93__	CHEBI:61827: β-melibiose	model	CHEBI:36233: disaccharide	automatic	simple sugars
+M_meoh__91__e__93__	CHEBI:6816: methanol	model	CHEBI:15734: primary alcohol	automatic	alcohols & aldehydes
+M_met_L__91__e__93__	CHEBI:32644: methioninate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_metala__91__e__93__					other
+M_metsox_S_L__91__e__93__					other
+M_mg2__91__e__93__	CHEBI:6635: magnesium(2+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_miso__91__e__93__					other
+M_miso_glc__91__e__93__					other
+M_mma__91__e__93__					other
+M_mn2__91__e__93__	CHEBI:21435: manganese(2+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_mqn7__91__e__93__					other
+M_mqn8__91__e__93__					other
+M_mrphn_3glc__91__e__93__					other
+M_mrphn_6glc__91__e__93__					other
+M_mrphn__91__e__93__					other
+M_mtym__91__e__93__					other
+M_mtz__91__e__93__					other
+M_mtz_glc__91__e__93__					other
+M_na1__91__e__93__	CHEBI:9175: sodium(1+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_nac__91__e__93__	CHEBI:7559: nicotinic acid	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_ncam__91__e__93__	CHEBI:7556: nicotinamide	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_nh4__91__e__93__	CHEBI:7435: ammonium	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_nmn__91__e__93__	CHEBI:7557: NMN zwitterion	model	CHEBI:25608: nucleoside phosphate	automatic	nucleotides & deriv.
+M_no2__91__e__93__	CHEBI:7585: nitrite	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_no3__91__e__93__	CHEBI:14654: nitrate	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_norval_L__91__e__93__					other
+M_nsldp_m5__91__e__93__					other
+M_nsldp_m5_glc__91__e__93__					other
+M_nverp__91__e__93__					other
+M_nverp_glc__91__e__93__					other
+M_ocdca__91__e__93__	CHEBI:25629: octadecanoate	model	CHEBI:58954: straight-chain saturated fatty acid anion	automatic	fatty acids
+M_odsm_egltmn__91__e__93__					other
+M_odsm_egltmn_glc__91__e__93__					other
+M_odsm_gltmn__91__e__93__					other
+M_odsm_gltmn_glc__91__e__93__					other
+M_oh_etr__91__e__93__					other
+M_oh_etr_glc__91__e__93__					other
+M_oh_pbl__91__e__93__					other
+M_oh_pbl_glc__91__e__93__					other
+M_orn__91__e__93__	CHEBI:11448: ornithinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_orot__91__e__93__	CHEBI:7787: orotic acid	model	CHEBI:39447: pyrimidines	automatic	nucleotides & deriv.
+M_oxa__91__e__93__	CHEBI:132952: oxalate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_pac__91__e__93__	CHEBI:14779: phenylacetate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_pcresol__91__e__93__					other
+M_peamn__91__e__93__	CHEBI:8063: 2-phenylethylamine	model	CHEBI:22315: alkaloid	automatic	alkaloids
+M_pect__91__e__93__					other
+M_pecticgal__91__e__93__					other
+M_phe_L__91__e__93__	CHEBI:32504: phenylalaninate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_pheme__91__e__93__	CHEBI:26355: heme b	model	CHEBI:30413: heme	automatic	cofactors
+M_phenol__91__e__93__	CHEBI:8071: phenol	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_phppa__91__e__93__					other
+M_phppa_glc__91__e__93__					other
+M_phtn_glc__91__e__93__					other
+M_pi__91__e__93__	CHEBI:7793: phosphate(3−)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_pime__91__e__93__	CHEBI:133773: pimelate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_pnto_R__91__e__93__	CHEBI:11008: (R)-pantothenate	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_ppa__91__e__93__	CHEBI:17272: propionate	manual	CHEBI:28868: fatty acid anion	automatic	fatty acids
+M_ppi__91__e__93__	CHEBI:33017: diphosphate(1−)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_pro_L__91__e__93__	CHEBI:32871: prolinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_prob__91__e__93__					other
+M_prob_glc__91__e__93__					other
+M_propl__91__e__93__					other
+M_propl_glc__91__e__93__					other
+M_prx_mII__91__e__93__					other
+M_prx_mII_glc__91__e__93__					other
+M_prx_mI__91__e__93__					other
+M_prx_mI_glc__91__e__93__					other
+M_psics_D__91__e__93__					other
+M_ptrc__91__e__93__	CHEBI:8650: putrescine	model	CHEBI:88061: polyamine	automatic	polyamines
+M_ptvst__91__e__93__					other
+M_ptvstgluc__91__e__93__					other
+M_pullulan1200__91__e__93__					other
+M_pvs__91__e__93__					other
+M_pvsgluc__91__e__93__					other
+M_pydam__91__e__93__	CHEBI:8669: pyridoxamine	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_pydx__91__e__93__	CHEBI:8667: pyridoxal	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_pydxn__91__e__93__	CHEBI:8671: pyridoxine	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_pyr__91__e__93__	CHEBI:14987: pyruvate	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_q8__91__e__93__					other
+M_r406__91__e__93__					other
+M_r406_glc__91__e__93__					other
+M_r529__91__e__93__					other
+M_r529_glc__91__e__93__					other
+M_r788__91__e__93__					other
+M_raffin__91__e__93__	CHEBI:8771: raffinose	model	CHEBI:50699: oligosaccharide (undefined)	automatic	oligosaccharides
+M_rbflvrd__91__e__93__					other
+M_regfnb__91__e__93__					other
+M_regfnb_glc__91__e__93__					other
+M_rep__91__e__93__					other
+M_rep_glc__91__e__93__					other
+M_rhamnogalurII__91__e__93__					other
+M_rhamnogalurI__91__e__93__					other
+M_rib_D__91__e__93__	CHEBI:13011: D-ribose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_ribflv__91__e__93__	CHEBI:8843: riboflavin	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_rmn__91__e__93__	CHEBI:26546: rhamnose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_rpn_104557__91__e__93__					other
+M_rpn_104557_cb_glc__91__e__93__					other
+M_rpn_96990__91__e__93__					other
+M_rpn_96990_glc__91__e__93__					other
+M_rpn_oh__91__e__93__					other
+M_rpn_oh_glc__91__e__93__					other
+M_rsv__91__e__93__					other
+M_rsvgluc__91__e__93__					other
+M_sT_antigen__91__e__93__					other
+M_sTn_antigen__91__e__93__					other
+M_salcn__91__e__93__	CHEBI:9002: salicin	model	CHEBI:15734: primary alcohol	automatic	alcohols & aldehydes
+M_sb_611855__91__e__93__					other
+M_sb_y__91__e__93__					other
+M_sch_488128__91__e__93__					other
+M_sch_57871__91__e__93__					other
+M_sch_57871_glc__91__e__93__					other
+M_ser_L__91__e__93__	CHEBI:32845: serinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_sfnd_1689__91__e__93__					other
+M_sfnd_1689_glc__91__e__93__					other
+M_sftz__91__e__93__					other
+M_sftz_glc__91__e__93__					other
+M_sheme__91__e__93__	CHEBI:9166: siroheme	model	CHEBI:30413: heme	automatic	cofactors
+M_simvgluc__91__e__93__					other
+M_smap__91__e__93__					other
+M_smap_glc__91__e__93__					other
+M_smvacid__91__e__93__					other
+M_sn38__91__e__93__					other
+M_sn38g__91__e__93__					other
+M_so3__91__e__93__	CHEBI:15139: sulfite	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_so4__91__e__93__	CHEBI:9335: sulfate	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_spmd__91__e__93__	CHEBI:9218: spermidine	model	CHEBI:88061: polyamine	automatic	polyamines
+M_spz__91__e__93__					other
+M_spz_glc__91__e__93__					other
+M_spz_sfn__91__e__93__					other
+M_spz_sfn_glc__91__e__93__					other
+M_srv__91__e__93__					other
+M_stg__91__e__93__					other
+M_stg_m3__91__e__93__					other
+M_stg_m4__91__e__93__					other
+M_strch1__91__e__93__					other
+M_strch2__91__e__93__					other
+M_stys__91__e__93__					other
+M_succ__91__e__93__	CHEBI:15125: succinate(2−)	model	CHEBI:29067: carboxylic acid anion	automatic	carboxylic acids
+M_sucr__91__e__93__	CHEBI:9314: sucrose	model	CHEBI:36233: disaccharide	automatic	simple sugars
+M_tat__91__e__93__					other
+M_taur__91__e__93__	CHEBI:9406: taurine	model	CHEBI:35352: organonitrogen compound	automatic	organonitrogen compounds
+M_tdchola__91__e__93__					other
+M_tet__91__e__93__	CHEBI:15226: tetrathionate(2−)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_tgz__91__e__93__					other
+M_tgz_glc__91__e__93__					other
+M_thm__91__e__93__	CHEBI:33283: thiamine(1+) chloride	model	CHEBI:75769: vitamin B	automatic	vitamins
+M_thr_L__91__e__93__	CHEBI:32832: threoninate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_thsacmp__91__e__93__					other
+M_thymd__91__e__93__	CHEBI:9579: thymidine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_tlf_a_1a__91__e__93__					other
+M_tlf_a_1b__91__e__93__					other
+M_tlf_a_1x__91__e__93__					other
+M_tlf_a_2__91__e__93__					other
+M_tlf_a_2a__91__e__93__					other
+M_tlf_a_3__91__e__93__					other
+M_tlf_a_4__91__e__93__					other
+M_tlf_a__91__e__93__					other
+M_tlf_a_m1__91__e__93__					other
+M_tlf_a_m2__91__e__93__					other
+M_tlf_a_m3__91__e__93__					other
+M_tlf_a_m4__91__e__93__					other
+M_tlf_a_m4a__91__e__93__					other
+M_tlf_a_m5__91__e__93__					other
+M_tlf_a_m5a__91__e__93__					other
+M_tlf_a_m5b__91__e__93__					other
+M_tlf_a_m6__91__e__93__					other
+M_tlf_a_m9__91__e__93__					other
+M_tlms__91__e__93__					other
+M_tlms_glc__91__e__93__					other
+M_tma__91__e__93__	CHEBI:9732: trimethylamine	model	CHEBI:35352: organonitrogen compound	automatic	organonitrogen compounds
+M_tmacmp__91__e__93__					other
+M_tmao__91__e__93__	CHEBI:9733: trimethylamine N-oxide	model	CHEBI:35352: organonitrogen compound	Codex	organonitrogen compounds
+M_tolcp__91__e__93__					other
+M_tolcp_ac__91__e__93__					other
+M_tolcp_ac_glc__91__e__93__					other
+M_tolcp_am__91__e__93__					other
+M_tolcp_am_glc__91__e__93__					other
+M_tolcp_glc__91__e__93__					other
+M_tpno_1glc_4g__91__e__93__					other
+M_tpno_4g__91__e__93__					other
+M_tpno_4glc__91__e__93__					other
+M_tpnoh__91__e__93__					other
+M_tre__91__e__93__	CHEBI:27082: trehalose	model	CHEBI:36233: disaccharide	automatic	simple sugars
+M_trp_L__91__e__93__	CHEBI:32727: tryptophanate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_tsacmgluc__91__e__93__					other
+M_tsul__91__e__93__	CHEBI:9569: thiosulfate(2−)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
+M_tym__91__e__93__	CHEBI:9799: tyramine	model	CHEBI:33853: phenols	automatic	aromatic compounds
+M_uchol__91__e__93__					other
+M_ura__91__e__93__	CHEBI:9882: uracil	model	CHEBI:18282: nucleobase	automatic	nucleotides & deriv.
+M_urea__91__e__93__	CHEBI:9888: urea	model	CHEBI:16199: urea	automatic	urea & deriv.
+M_uri__91__e__93__	CHEBI:9893: uridine	model	CHEBI:33838: nucleoside	automatic	nucleotides & deriv.
+M_val_L__91__e__93__	CHEBI:32859: valinate	model	CHEBI:37022: amino-acid anion	automatic	amino acids & deriv.
+M_xan__91__e__93__	CHEBI:15318: xanthine	model	CHEBI:18282: nucleobase	automatic	nucleotides & deriv.
+M_xyl_D__91__e__93__	CHEBI:65327: D-xylose	model	CHEBI:35381: monosaccharide	automatic	simple sugars
+M_xylan__91__e__93__					other
+M_xylottr__91__e__93__					other
+M_xyluglc__91__e__93__					other
+M_zn2__91__e__93__	CHEBI:10113: zinc(2+)	model	CHEBI:24835: inorganic molecular entity	automatic	inorganic ions & atoms
