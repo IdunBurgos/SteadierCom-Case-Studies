@@ -64,35 +64,15 @@ def plot_triplet_violin(merged,metclass2color_dict,threshold=1e-6):
             }
     ).fillna(0).sort_values("freq_count",ascending=False)
 
-
     hue_order = class_count.index
     
     fig = plt.figure(figsize =([16, 8]))
     gs = gridspec.GridSpec(2, 6)
-    ax1a = plt.subplot(gs[:1, :2])
-    ax1b = plt.subplot(gs[1, :2])
-    ax2 = plt.subplot(gs[0, 2:])
-    ax3 = plt.subplot(gs[1, 2:])
+    ax1 = plt.subplot(gs[0, 2:])
+    ax2 = plt.subplot(gs[1, 2:])
     alpha=0.6
 
-    ax1a = class_count.T.plot.bar(color=metclass2color_dict,
-                ax=ax1a,
-                legend=None,
-                alpha=alpha
-                )
-    ax1a.set_ylabel("Counts")
-    ax1a.set_xticklabels(["frequency","SMETANA"])
-
-
-    ax1b = class_unique_count.T.plot.bar(color=metclass2color_dict,
-                ax=ax1b,
-                legend=None,
-                alpha=alpha
-                )
-    ax1b.set_ylabel("Unique Counts")
-    ax1b.set_xticklabels(["frequency","SMETANA"])
-
-    axs = [ax2,ax3]
+    axs = [ax1,ax2]
     merged_list = [merged_steadier,merged_smetana]
     metric_list = ["frequency","smetana"]
     legend_list = [True, None]
@@ -181,16 +161,16 @@ def plot_triplet_violin(merged,metclass2color_dict,threshold=1e-6):
             ax.add_artist(color_legend)
             ax.add_artist(edge_legend)
         
-    ax2.set_title("SteadierCom - frequency")
-    ax2.set_xlabel("")
+    ax1.set_title("SteadierCom - frequency")
+    ax1.set_xlabel("")
+    ax1.set_xticklabels([])
+
+    ax2.set_title("SMETANA")
+    ax2.set_xlabel("Metabolite class")
+    ax2.set_ylabel("SMETANA")
+    ax2.tick_params(axis='x', rotation=90)
     ax2.set_xticklabels([])
-    
-    ax3.set_title("SMETANA")
-    ax3.set_xlabel("Metabolite class")
-    ax3.set_ylabel("SMETANA")
-    ax3.tick_params(axis='x', rotation=90)
-    ax3.set_xticklabels([])
 
 
     fig.tight_layout(rect=[0, 0, 0.60, 1])
-    return fig,(ax1a,ax1b,ax2,ax3)
+    return fig,(ax1,ax2)

@@ -17,54 +17,57 @@ def _cooperation_agg(simulation_res, metric="rate"):
     Details: Finds the norm of flux for each member and calculate the sum of normalized flux coming to member_main
     from member_second. 
 
-    Returns a Series with the cooperation scores.
+    Returns a Series with the cooperation scores for each donor-receiver pair.
     """
 
     df = simulation_res.copy()
 
-    # total inflow per receiver (guard zeros)
+    # total inflow per receiver also counting for environment (!)
     total = df.groupby("receiver")[metric].transform("sum")
     total_safe = total.replace(0, np.nan)
 
-    # normalized contribution to A
+    # each interaction normalized to total mass received by the member
     df["norm_flux"] = df[metric] / total_safe
     df["norm_flux"] = df["norm_flux"].fillna(0.0)
 
-    # drop environment as a 'cooperating member'
+    # removing environment from results
     df = df[df["donor"] != "environment"]
 
-    # sums all fluxes in donor-receiver relationship
-    # TO-DO: consider if aggregating at this point is necessary (I guess it is because it's showing the sum and not the average.)
+    # sums all normalised fluxes to get donor-receiver cooperation scores
+
     coop = df.groupby(["donor", "receiver"], as_index=True)["norm_flux"].sum()
     coop.index.names = ["member_second", "member_main"]
     coop.name = "simulated"
     return coop
 
 
-def _competition_agg(simulation_res, metric="rate", met_column="compound", method=1):
+def _competition_agg(simulation_res, metric="rate", met_column="compound", method=1, min_norm= 1e-6):
 
     """
     Finds the competition scores between members.
+
+    min_norm: Minimum normalized value to consider for competition.
 
     Returns a Series with the competition scores.
     """
     df = simulation_res.copy()
 
-    # absolute consumption: member x compound
+    # total inflow per receiver x compound (also counting from environment)
     R = (
         df.groupby(["receiver", met_column])[metric]
           .sum()
           .unstack(fill_value=0.0)
     )
 
-    # normalized consumption within each member
+    # normalised consumption of compound by receiver
     M = R.div(R.sum(axis=1), axis=0)
 
     X = M.values
 
     if method == 1:
         # weighted binary overlap
-        U = (M > 1e-6).astype(int)
+        U = (M > min_norm).astype(int)
+        # find overlap
         C = X @ U.values.T
 
     elif method == 2:

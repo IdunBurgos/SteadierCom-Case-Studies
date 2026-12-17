@@ -128,9 +128,9 @@ def add_metabolomics(merged_sim,metabolomics,metid2metname,sim_data_columns,exp_
             merged_sim_exp["exp_interact"].eq(False),
         ],
         [
-            "met not measured",
-            "supported",
-            "not supported",
+            "Not measured",
+            "Supported",
+            "Not supported",
         ],
         default=pd.NA,
     )

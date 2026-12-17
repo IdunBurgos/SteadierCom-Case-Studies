@@ -7,13 +7,13 @@ import matplotlib.gridspec as gridspec
 import seaborn as sns
 
 
-cmap_dict_overlap = {"met not measured":"#ffe599","not supported":"#b05ab4","supported":"#35af00"}
+cmap_dict_overlap = {"Not measured":"#ffe599","Not supported":"#b05ab4","Supported":"#35af00"}
 
 
-def plot_triplets_scatter(df_merge):
+def plot_triplets_scatter(df_merge,figsize=(7,6)):
 
     # prepare figure with 3 subplots
-    fig = plt.figure(constrained_layout=True,figsize=(8,6))
+    fig = plt.figure(constrained_layout=True,figsize=figsize)
     spec = gridspec.GridSpec(ncols=4, nrows=4, figure=fig)
 
     ax1 = fig.add_subplot(spec[1:, 3])
@@ -31,7 +31,7 @@ def plot_triplets_scatter(df_merge):
         plot_df,
         x="smetana_median",#"smetana",
         y="steadiercom_median",#"frequency",
-        hue="experimental_support", #"overlap",
+        hue="experimental_support", #"overlap"
         s=50,
         palette=cmap_dict_overlap,
         hue_order=hue_order,
@@ -41,7 +41,7 @@ def plot_triplets_scatter(df_merge):
         zorder=1,
     )
 
-    plot_df_reduced = plot_df.query("experimental_support != 'met not measured'").copy()
+    plot_df_reduced = plot_df.query("experimental_support != 'Not measured'").copy()
     y_errors = [plot_df_reduced["steadiercom_median"] - plot_df_reduced["steadiercom_q25"], plot_df_reduced["steadiercom_q75"] - plot_df_reduced["steadiercom_median"]]
     x_errors = [plot_df_reduced["smetana_median"] - plot_df_reduced["smetana_q25"], plot_df_reduced["smetana_q75"] - plot_df_reduced["smetana_median"]]
 
@@ -57,8 +57,8 @@ def plot_triplets_scatter(df_merge):
         zorder=2,
     )
 
-    ax3.set_ylabel("steadiercom: frequency")
-    ax3.set_xlabel("smetana")
+    ax3.set_ylabel("SteadierCom")
+    ax3.set_xlabel("SMETANA")
 
 
     # Histograms for steadiercom and smetana
@@ -97,7 +97,7 @@ def plot_triplets_scatter(df_merge):
     return fig,(ax1,ax2,ax3,ax_legend)
 
 
-def plot_triplets_violin(merged,metclass2color_dict,threshold=1e-6):
+def plot_triplets_violin(merged,threshold=1e-6,legend=True,figsize=(6, 6)):
 
     threshold_main_classes = 0.15 # Min value of highest reported interaction score for compound
 
@@ -148,49 +148,21 @@ def plot_triplets_violin(merged,metclass2color_dict,threshold=1e-6):
             }
     ).fillna(0).sort_values("freq_count",ascending=False)
 
-    class_unique_count = pd.DataFrame(
-        {"freq_count": (
-            merged_steadier.groupby("super_class")["compound"]
-            .nunique()
-            ),
-        "mus_count":(
-            merged_smetana.groupby("super_class")["compound"]
-            .nunique()
-            ) 
-            }
-    ).fillna(0).sort_values("freq_count",ascending=False)
-
     hue_order = class_count.index
-    
-    fig = plt.figure(figsize =([12, 8]))
-    gs = gridspec.GridSpec(2, 6)
-    ax1a = plt.subplot(gs[:1, :2])
-    ax1b = plt.subplot(gs[1, :2])
-    ax2 = plt.subplot(gs[0, 2:])
-    ax3 = plt.subplot(gs[1, 2:])
+
+    fig, (ax1, ax2) = plt.subplots(2, 1, figsize=figsize)
+
     alpha=0.6
 
-    ax1a = class_count.T.plot.bar(color=metclass2color_dict,
-                ax=ax1a,
-                legend=None,
-                alpha=alpha
-                )
-    ax1a.set_ylabel("Counts")
-    ax1a.set_xticklabels(["frequency","SMETANA"])
-
-
-    ax1b = class_unique_count.T.plot.bar(color=metclass2color_dict,
-                ax=ax1b,
-                legend=None,
-                alpha=alpha
-                )
-    ax1b.set_ylabel("Unique Counts")
-    ax1b.set_xticklabels(["frequency","SMETANA"])
-
-    axs = [ax2,ax3]
+    axs = [ax1,ax2]
     merged_list = [merged_steadier,merged_smetana]
     metric_list = ["frequency","smetana"]
-    legend_list = [True, None]
+
+    add_legend = legend
+    if add_legend:
+        legend_list = [True, None]
+    else:
+        legend_list = [None, None]
 
 
     for ax,merged_spec,metric,legend in zip(axs,merged_list,metric_list,legend_list):
@@ -224,16 +196,19 @@ def plot_triplets_violin(merged,metclass2color_dict,threshold=1e-6):
                     medianprops={"color": "r", "linewidth": 0.5},
                     width=0.7,
                     )
-    ax2.set_title("SteadierCom - frequency")
-    ax2.set_xlabel("")
-    ax2.set_xticklabels([])
-    ax2.legend(loc='upper left', bbox_to_anchor=(1.0, 1),title="Metabolite class")  
+    ax1.set_title("SteadierCom")
+    ax1.set_xlabel("")
+    ax1.set_ylabel("SteadierCom")
+    ax1.set_xticklabels([])
+
+    if add_legend:
+        ax1.legend(loc='upper left', bbox_to_anchor=(1.0, 1),title="Interaction support")  
     
-    ax3.set_title("SMETANA")
-    ax3.set_xlabel("Metabolite class")
-    ax3.set_ylabel("SMETANA")
-    ax3.tick_params(axis='x', rotation=90)
+    ax2.set_title("SMETANA")
+    ax2.set_xlabel("")
+    ax2.set_ylabel("SMETANA")
+    ax2.tick_params(axis='x', rotation=90)
     plt.tight_layout()
 
-    return fig,(ax1a,ax1b,ax2,ax3)
+    return fig,(ax1,ax2)
 
