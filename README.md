@@ -5,6 +5,8 @@ Notebooks show results of analysis with SteadierCom of two case studies:
 
 ### How to navigate this repository
 
+For current research threads and resume points, see [Research threads](THREADS.md).
+
 Main information is in the 'notebooks' directory  (Notebooks 5.x.x).
 
 #### Repository Structure
