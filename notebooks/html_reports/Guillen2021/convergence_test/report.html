@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Convergence analysis</title>
+<title>Effect of sample size on SteadierCom result</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   :root { --fg:#111; --muted:#666; --bg:#fff; --card:#fafafa; --accent:#0b5fff; }
@@ -33,122 +33,58 @@
 <body>
   <div class="report">
     <header>
-      <h1>Convergence analysis</h1>
-      <div class="meta">Generated 2025-09-23 20:24 · Idun Burgos</div>
+      <h1>Effect of sample size on SteadierCom result</h1>
+      <div class="meta">Generated 2026-11-30 12:37 </div>
     </header>
     <h2>General results across 20001 samples</h2><p>As a basis for this analysis we calculate some general properties of our data. 
 We have <b>20001 samples</b> and <b>2464 metabolite-member interactions (variables)</b>, which is assumed to be a larger number than what in most cases will be necessary to perform. This therefore serves as an approximate to the 'population'.
-<b>SteadierCom</b> takes a number of samples, a batch, and gives the user the mean value of each variable from this batch. Based on the sample mean of the 'population' dataset described above, the following results show the max, median and mean flux of the variables:</p><div class="card"><table class="dataframe table">
+<b>SteadierCom</b> takes a number of samples, a batch, and gives the user the mean value of each variable from this batch. Based on the sample mean of the 'population' dataset described above, the following results show the max, median and mean flux of the variables:</p><table class="dataframe table">
   <thead>
     <tr style="text-align: right;">
       <th></th>
-      <th>value</th>
-    </tr>
-    <tr>
       <th>metric</th>
-      <th></th>
+      <th>value</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <th>Mean of 'population' means</th>
+      <th>0</th>
+      <td>Mean of 'population' means</td>
       <td>0.015476</td>
     </tr>
     <tr>
-      <th>Max of 'population' means</th>
-      <td>1.260731</td>
-    </tr>
-    <tr>
-      <th>Median of 'population' means</th>
+      <th>1</th>
+      <td>Median of 'population' means</td>
       <td>0.000611</td>
     </tr>
+    <tr>
+      <th>2</th>
+      <td>Rank of total population matrix</td>
+      <td>2148.000000</td>
+    </tr>
   </tbody>
-</table></div><h2>Bootstrapping for calculating SE and RSE</h2><p>In order to evaluate the effect of increasing sample size we have created <i><b>S</b></i> batches of <i><b>N</b></i> samples. We assess the similarity between these batches by computing the <b>standard error (SE)</b> of the batch means for each variable. Since the mean of each variable is quite different we also look at the <b>realtive SE (RSE)</b>, which expresses the variability of the mean of each variable relative to their mean.</p><p>The <i><b>S</b></i>=200 batches were created using bootstrapping with replacement at various <i><b>N</b></i> values.</p><h3>SE and RSE vs batch size</h3><p>This figure shows the change in standard error of the mean (SE) and relative standard error (RSE) when batch size increases (has more samples). A low SE means that the results from simulations with a similar number of samples are quite similar.</p>
+</table><h2>Standard error (SE) and relative standard error (RSE)</h2><h3>SE and RSE vs batch size</h3><p>This figure shows the change in standard error of the mean (SE) and relative standard error (RSE) when batch size increases (has more samples). A low SE means that the results from simulations with a similar number of samples are quite similar.</p>
         <div class="card img">
           <figure>
             <img src="figures/fig_std_cv.png" loading="lazy" />
             <figcaption>Change in SE at various batch sizes</figcaption>
           </figure>
         </div>
-        <h3>RSE at different means and frequencies of variable observations</h3><p>As described previously, the metabolite-member interactions (variables) will have different mean values. It is also expected that some samples will give a non-zero value of a metabolite-member interactions, while others will not. From this we can both calculate the mean of the variable in the batch and also the frequency that the interaction was observed. In this part of the report, study RSE as a function of the mean flux across all batches (mean of means, left plot) and as a function of frequency across all batches (mean of frequencies, right plot).</p><p>As described previously, the metabolite-member interactions (variables) will have different mean values. It is also expected that some samples will give a non-zero value of a metabolite-member interactions, while others will not. From this we can both calculate the mean of the variable in the batch and also the frequency that the interaction was observed. In this part of the report, study RSE as a function of the mean flux across all batches (mean of means, left plot) and as a function of frequency across all batches (mean of frequencies, right plot).</p>
+        <h3>RSE at different means and frequencies of variable observations</h3><p>The metabolite-member interactions (variables) will have different mean values. It is also expected that some samples will give a non-zero value of a metabolite-member interactions, while others will not. From this we can both calculate the mean of the variable in the batch and also the frequency that the interaction was observed. In this part of the report, study RSE as a function of the mean flux across all batches (mean of means, left plot) and as a function of frequency across all batches (mean of frequencies, right plot).</p>
         <div class="card img">
           <figure>
             <img src="figures/fig_flux_sample.png" loading="lazy" />
             <figcaption>Change in RSE at various sample sizes. The lines are made with statsmodel lowess and represent the scatterplot created by plotting the  mean and RSE of each variable at different batch sizes. The histogram shows the underlying distribution in the 20001 samples, i.e. ~population mean or frequency of each variable.</figcaption>
           </figure>
         </div>
-        <h2>Effect of increasing sample size by 500 on RSE [%]</h2><p>From the previous plot we see that how the frequency of an observed interaction (variable) and its mean value affect the RSE value. The results show that there is more relative uncertainity in the interactions that rarely occur or occur with a low mean rate. Moreover,  frequency and mean are related, since lower frequency of an interaction also drives down its mean value.</p><p>To account for this in determining sample size, we will filter values based on ~population median and frequency. Interactions (variables) that occur with &lt;1% of samples (&lt;0.01 frequency) in the population are unlikely to be of importance. The same is true for interactions that occur at a very low mean rate for example &lt;1% of the mean of the population means of all variables.</p><div class="card"><table class="dataframe table">
-  <thead>
-    <tr style="text-align: right;">
-      <th></th>
-      <th></th>
-      <th>Change in RSE [%]</th>
-      <th>Current RSE [%]</th>
-    </tr>
-    <tr>
-      <th>previoius sample size</th>
-      <th>current sample size</th>
-      <th></th>
-      <th></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th>500</th>
-      <th>1000</th>
-      <td>-13.078362</td>
-      <td>31.705296</td>
-    </tr>
-    <tr>
-      <th>1000</th>
-      <th>1500</th>
-      <td>-5.932738</td>
-      <td>25.772558</td>
-    </tr>
-    <tr>
-      <th>1500</th>
-      <th>2000</th>
-      <td>-3.281135</td>
-      <td>22.491423</td>
-    </tr>
-    <tr>
-      <th>2000</th>
-      <th>2500</th>
-      <td>-2.397655</td>
-      <td>20.093768</td>
-    </tr>
-    <tr>
-      <th>2500</th>
-      <th>3000</th>
-      <td>-1.799393</td>
-      <td>18.294376</td>
-    </tr>
-    <tr>
-      <th>3000</th>
-      <th>3500</th>
-      <td>-1.399797</td>
-      <td>16.894579</td>
-    </tr>
-    <tr>
-      <th>3500</th>
-      <th>4000</th>
-      <td>-1.046232</td>
-      <td>15.848347</td>
-    </tr>
-    <tr>
-      <th>4000</th>
-      <th>4500</th>
-      <td>-0.936061</td>
-      <td>14.912287</td>
-    </tr>
-    <tr>
-      <th>4500</th>
-      <th>5000</th>
-      <td>-0.737046</td>
-      <td>14.175240</td>
-    </tr>
-  </tbody>
-</table></div>
+        <h2>Bootstrapping for calculating ranks at different sample sizes</h2><p>In order to evaluate the effect of increasing sample size we have created <i><b>S</b></i> batches of <i><b>N</b></i> samples. We assess the similarity between these batches by computing the rank of each sampled solution.</p><p>The <i><b>S</b></i>=20 batches were created using bootstrapping with replacement at various <i><b>N</b></i> values.</p><p>This figure shows the change in rank when batch size increases (has more samples), and how increasing number of samples corresponds to more solutions.</p>
+        <div class="card img">
+          <figure>
+            <img src="figures/fig_rank.png" loading="lazy" />
+            <figcaption>Effect of sample size on rank</figcaption>
+          </figure>
+        </div>
+        
   </div>
 </body>
 </html>
