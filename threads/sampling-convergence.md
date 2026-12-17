@@ -1,6 +1,6 @@
 # Sampling convergence
 
-Reviewed: 2026-12-17
+Updated: 2026-12-17
 
 **Scientific stage:** Consolidating
 
@@ -26,7 +26,7 @@ Reviewed: 2026-12-17
 
 **Depends on:** Chosen models, medium, growth/abundance constraints, convergence criteria and sampling code.
 
-**Suggested resume point:** Read the current reports and record the accepted sample count and criterion for each setting.
+**Suggested resume point:** Agree on the target quantities and precision criterion before changing the test method. Review duplicate handling and the report/code resampling discrepancy, then assess the existing samples before deciding whether new simulations are needed.
 
 **If something changes:** Changed model/constraints or sampling method → reassess convergence and downstream simulation settings.
 

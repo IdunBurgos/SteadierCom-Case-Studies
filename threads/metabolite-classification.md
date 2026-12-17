@@ -1,6 +1,6 @@
 # Metabolite classification
 
-Reviewed: 2026-12-17
+Updated: 2026-12-17
 
 **Scientific stage:** Publication
 
@@ -8,7 +8,7 @@ Reviewed: 2026-12-17
 
 **Work status:** Parked
 
-**Assessment basis (provisional):** The classification approach is defined; remaining work concerns curation and alignment of consuming notebooks. Rules, manual assignments, export code, documentation and tests are separated. December 15–16 changes suggest Active. Full regeneration with recorded external-data/environment versions has not been verified, so the tests alone do not establish Reproducible or Maintained.
+**Assessment basis:** The classification approach is defined, with rules, manual assignments, export code, documentation and tests separated. The recorded stage is Publication and work status is Parked. Consumer alignment and scientific curation completeness remain review questions. Full regeneration with recorded external-data/environment versions has not been verified, so tests alone do not establish Reproducible or Maintained.
 
 **Evidence snapshot:** Implemented; consumer alignment needs review
 

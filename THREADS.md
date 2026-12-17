@@ -28,12 +28,12 @@
 <td bgcolor="#fef3c7" style="background-color: #fef3c7; color: #713f12; padding: 8px 12px;">Parked</td>
 </tr>
 <tr><td><a href="threads/gut-results.md">Gut microbiome results</a></td>
-<td bgcolor="#dcfce7" style="background-color: #dcfce7; color: #14532d; padding: 8px 12px;">Publication</td>
+<td bgcolor="#ede9fe" style="background-color: #ede9fe; color: #4c1d95; padding: 8px 12px;">Consolidating</td>
 <td bgcolor="#dbeafe" style="background-color: #dbeafe; color: #1e3a8a; padding: 8px 12px;">Structured</td>
 <td bgcolor="#fef3c7" style="background-color: #fef3c7; color: #713f12; padding: 8px 12px;">Parked</td>
 </tr>
 <tr><td><a href="threads/ecoli-results.md">E. coli main results</a></td>
-<td bgcolor="#dcfce7" style="background-color: #dcfce7; color: #14532d; padding: 8px 12px;">Publication</td>
+<td bgcolor="#ede9fe" style="background-color: #ede9fe; color: #4c1d95; padding: 8px 12px;">Consolidating</td>
 <td bgcolor="#ffedd5" style="background-color: #ffedd5; color: #7c2d12; padding: 8px 12px;">Prototype</td>
 <td bgcolor="#fef3c7" style="background-color: #fef3c7; color: #713f12; padding: 8px 12px;">Parked</td>
 </tr>
@@ -57,7 +57,7 @@
 
 <!-- thread-index:end -->
 
-The initial review did not assign Closed, Reproducible/Maintained or Publication without stronger evidence. Update the fields in individual threads as that evidence becomes available.
+The table reflects the labels recorded in each thread. Assessment notes distinguish documented status from evidence about results and reproducibility; labels alone do not establish validation or input/output freshness.
 
 ## Stage definitions
 

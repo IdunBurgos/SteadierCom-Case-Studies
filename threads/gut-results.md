@@ -1,14 +1,14 @@
 # Gut microbiome results
 
-Reviewed: 2026-12-17
+Updated: 2026-12-17
 
-**Scientific stage:** Publication
+**Scientific stage:** Consolidating
 
 **Implementation stage:** Structured
 
 **Work status:** Parked
 
-**Assessment basis (codex):** Step 5.1 assembles defined comparisons and main figures rather than only testing a new question. Processing and plotting are separated into reusable modules. December changes to the notebook and helpers suggest Active. Saved NameErrors mean a clean full run is not established; they are historical outputs, not failures reproduced in this review. Selection for the paper is not confirmed, so Publication is not assigned yet.
+**Assessment basis:** Step 5.1 assembles defined comparisons and main figures. Processing and plotting are separated into reusable modules. The recorded stages are Consolidating/Structured and work status is Parked. Saved NameErrors are historical outputs, not failures reproduced in this review; a clean full run and final figure selection have not been verified.
 
 **Evidence snapshot:** Analysis and figures present; conclusions unconfirmed
 

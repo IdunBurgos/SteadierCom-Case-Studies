@@ -1,6 +1,6 @@
 # 38-mutant community
 
-Reviewed: 2026-12-17
+Updated: 2026-12-17
 
 **Scientific stage:** Exploratory
 
@@ -8,7 +8,7 @@ Reviewed: 2026-12-17
 
 **Work status:** Parked
 
-**Assessment basis (provisional):** Step å.1 contains hypotheses, conditional next steps and individual growth investigations; the shell runner currently requests only two samples. The workflow remains largely notebook-driven, despite reusing model helpers. The notebook was modified December 17, suggesting Active with lower confidence because a file timestamp can reflect saving or moving rather than scientific progress.
+**Assessment basis:** Step å.1 contains hypotheses, conditional next steps and individual growth investigations; the shell runner currently requests only two samples. The workflow remains largely notebook-driven, despite reusing model helpers. The recorded stages are Exploratory/Prototype and work status is Parked; recent file modification alone does not establish active research.
 
 **Evidence snapshot:** Exploratory code and input present; outcome unconfirmed
 

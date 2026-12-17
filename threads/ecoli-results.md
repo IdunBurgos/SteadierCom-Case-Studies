@@ -1,14 +1,14 @@
 # E. coli main results
 
-Reviewed: 2026-12-17
+Updated: 2026-12-17
 
-**Scientific stage:** Publication
+**Scientific stage:** Consolidating
 
 **Implementation stage:** Prototype
 
 **Work status:** Parked
 
-**Assessment basis (provisional):** The notebook has main figures, but explicitly leaves the experimental comparison for interaction-frequency predictions open. That unresolved validation approach places the overall thread at Evaluating. Shared data, processing and plotting functions support Structured. December notebook/helper changes suggest Active.
+**Assessment basis:** The notebook contains main figures and leaves the experimental comparison for interaction-frequency predictions open. The recorded stages are Consolidating/Prototype and work status is Parked. Shared data, processing and plotting functions exist, but their presence alone does not establish the maturity of the complete notebook workflow. The unresolved validation question remains relevant to interpretation.
 
 **Evidence snapshot:** Analysis and figures present; validation question open
 

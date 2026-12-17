@@ -1,6 +1,6 @@
 # Earlier analyses and network topology
 
-Reviewed: 2026-12-17
+Updated: 2026-12-17
 
 **Scientific stage:** Evaluating
 
@@ -8,7 +8,7 @@ Reviewed: 2026-12-17
 
 **Work status:** Closed
 
-**Assessment basis (provisional):** The archived notebooks compare predictions with experimental evidence and investigate network behavior; Evaluating is a broad label for this mixed collection. Separate loading, processing and plotting functions support Structured. Archive placement suggests Parked, but does not establish that the scientific questions were answered or deliberately abandoned, so Closed is not inferred.
+**Assessment basis:** The archived notebooks compare predictions with experimental evidence and investigate network behavior; Evaluating is a broad label for this mixed collection. Separate loading, processing and plotting functions support Structured. The recorded work status is Closed. This status does not establish that every historical finding has a current replacement; the closure rationale is not recorded here.
 
 **Evidence snapshot:** Archived by location; supersession unconfirmed
 

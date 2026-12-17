@@ -1,6 +1,6 @@
 # Models, medium and auxotrophies
 
-Reviewed: 2026-12-17
+Updated: 2026-12-17
 
 **Scientific stage:** Publication
 
@@ -8,7 +8,7 @@ Reviewed: 2026-12-17
 
 **Work status:** Parked
 
-**Assessment basis (provisional):** Model choices are implemented in preparation functions and feed the main analyses, while special cases still need reconciliation. Reusable preparation/simulation modules support Structured. December edits to Steps 1–2 suggest Active; the older Step x exploration may itself be parked.
+**Assessment basis:** Model choices are implemented in preparation functions and feed the main analyses. Reusable preparation/simulation modules support Structured. The recorded stage is Publication and work status is Parked; earlier timestamp-based activity estimates do not override these labels. Special cases and input freshness remain review questions, not established defects.
 
 **Evidence snapshot:** Workflow present; decisions need review
 
